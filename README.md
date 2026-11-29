@@ -1,33 +1,35 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Shop-Floor Material Flow Control System: Free Excel MRP Template, BOM Explosion Calculator, Kanban Inventory Tracker & Welding Production Planning Spreadsheet
+# Shop-Floor Material Flow Control System: Excel MRP Template, BOM Explosion Calculator, Kanban Inventory Tracker & Welding Production Planning Spreadsheet
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/a63af286-1115-4c2c-aa06-6d7e04aba1e4" />
 
-**A plug-and-play manufacturing inventory tracker, multi-level BOM explosion calculator, Kanban supermarket replenishment spreadsheet, and daily production scheduling Excel template for metal fabrication and welding workshops—available Free / Pay What You Want ($0+).**
+**A simple, cost-friendly manufacturing inventory tracker, multi-level BOM explosion calculator, Kanban supermarket replenishment spreadsheet, and daily production scheduling Excel template for SMB metal fabrication and welding workshops—currently in Early Access (`$0+` / Pay What You Want; planned full-featured release: `$59` one-time).**
 
-[![Price: Free / Pay What You Want](https://img.shields.io/badge/Price-Free%20%2F%20Pay%20What%20You%20Want-00A86B)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
-![Platform: Free Web Sandbox + Microsoft Excel (.xlsx)](https://img.shields.io/badge/Platform-Free%20Web%20Sandbox%20%2B%20Excel%20(.xlsx)-217346)
+![Stage: Early Access — Free / PWYW ($0+)](https://img.shields.io/badge/Early%20Access-Free%20%2F%20PWYW%20(%240%2B)%20%7C%20Planned%20Full%3A%20%2459-10B981)
+![Platform: Free Web Tool + Microsoft Excel (.xlsx)](https://img.shields.io/badge/Platform-Free%20Web%20Tool%20%2B%20Excel%20(.xlsx)-217346)
 ![Compatibility: Excel 2021+ & Microsoft 365](https://img.shields.io/badge/Compatibility-Excel%202021%2B%20%26%20M365%20Dynamic%20Arrays-2251FF)
-![Macros: Zero VBA / 100% Native Formulas](https://img.shields.io/badge/Macros-Zero%20VBA%20%2F%20IT--Friendly-0A66C2)
+![Category: SMB Manufacturing MRP & WIP Tracker](https://img.shields.io/badge/Category-SMB%20Manufacturing%20MRP%20%26%20WIP%20Tracker-0A66C2)
 
-**Shop-Floor Material Flow Control System** is a ready-to-use **Excel MRP template**, **manufacturing inventory control spreadsheet**, and **free browser-based production planning calculator** built for job shops, sheet metal fabricators, and welding operations. Paste your daily shift schedule and let the workbook automatically generate exact **Bill of Materials (BOM) part requirements**, **Kanban bin replenishment alerts**, **line-side trolley kitting checklists**, and **work-in-process (WIP) scrap backflushing**.
+**Shop-Floor Material Flow Control System** is a plug-and-play **Excel MRP template**, **manufacturing inventory control spreadsheet**, and **free browser-based production planning calculator** built specifically for small and midsize (SMB) job shops, sheet metal fabricators, and welding operations. Paste your daily shift schedule and let the workbook automatically generate exact **Bill of Materials (BOM) part requirements**, **Kanban bin replenishment alerts**, **line-side trolley kitting checklists**, and **work-in-process (WIP) scrap backflushing**.
 
-Designed for busy shop owners, supervisors, and first-time planners who want **instant, reliable shop-floor control without hiring consultants, writing complex formulas, or paying for bloated ERP/MES software**.
+Designed for busy shop owners, supervisors, and first-time planners who want **simple, high-value shop-floor control—without hiring consultants, writing complex formulas, or paying for bloated ERP/MES software features they will never use**.
 
-> ### Quick Access: Get the Free Excel Workbook ($0+ / Pay What You Want) or Try It Live
+> ### Quick Access: Try Early Access Free (`$0+` / Pay What You Want) & Help Shape the Full `$59` Release
 >
-> - **Download the Complete Offline Excel Workbook (.xlsx) — Free / Pay What You Want ($0+):** Paste your own part numbers, save your BOM master data locally, and run repeatable shift planning offline on your own computer. No macros, no subscriptions, and zero cloud lock-in.  
->   👉 **[Get the Free Shop-Floor MRP, BOM Explosion & Production Planning Excel Template (.xlsx) ($0+ / Pay What You Want)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)**
+> * **Download the Offline Excel Workbook (`.xlsx`) — Early Access Free / Pay What You Want (`$0+`):** Currently in its early development stage and actively updated toward a complete, full-featured SMB Excel product (**planned retail price: `$59` one-time**). Paste your own part numbers, run repeatable shift planning offline with zero macros or subscriptions, and share feedback to guide upcoming updates.
 >
-> - **Try the Free Interactive Web Sandbox (Instant Browser Demo):** Test the entire workflow online in seconds with pre-loaded welding workshop sample data—no download or signup required.  
->   👉 **[Launch the Free Interactive Shop-Floor MRP, BOM Explosion & Kanban Calculator Web Tool](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)**
+>   👉 [**Get Early Access to the Shop-Floor MRP, BOM Explosion & Production Planning Excel Template (`.xlsx`) — Free / PWYW (`$0+`)**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
+>
+> * **Try the Free Interactive Web Sandbox (Instant Browser Demo):** Test the core workflow online in seconds with pre-loaded welding workshop sample data—no download or signup required.
+>
+>   👉 [**Launch the Free Interactive Shop-Floor MRP, BOM Explosion & Kanban Calculator Web Tool**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)
 
 ---
 
 ## Stop Firefighting on the Shop Floor: Everyday Problems Solved Automatically
 
-If you are looking for a **manufacturing inventory tracker Excel template**, **BOM shortage calculator**, or **work-in-process (WIP) tracking spreadsheet** that works straight out of the box, here is how this workbook turns daily chaos into clear 60-second decisions:
+If you are looking for a **manufacturing inventory tracker Excel template**, **BOM shortage calculator**, or **work-in-process (WIP) tracking spreadsheet** that stays simple and cost-friendly straight out of the box, here is how this workbook turns daily chaos into clear 60-second decisions:
 
 | Daily Shop-Floor Headache | Built-In Excel Control Module | How This Plug-and-Play Template Fixes It for You |
 | :--- | :--- | :--- |
@@ -42,9 +44,9 @@ If you are looking for a **manufacturing inventory tracker Excel template**, **B
 
 Want to inspect the layout, worksheets, and live structure before grabbing the `.xlsx` file?
 
-👉 **[View the Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1N-N2VQVZUTa1m0OsQ1CC3GZeBjZcTMWj/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+👉 [**View the Live Spreadsheet Preview on Google Sheets**](https://docs.google.com/spreadsheets/d/1N-N2VQVZUTa1m0OsQ1CC3GZeBjZcTMWj/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
-> **Compatibility Note:** Google Sheets may display occasional `#NAME?` warnings because certain native Microsoft 365 / Excel 2021+ dynamic array functions behave differently in Google Sheets. These warnings are preview-only and do not occur in Microsoft Excel. Download the `.xlsx` workbook and open it in **Microsoft Excel** for full automated functionality.
+> **Compatibility Note:** Google Sheets may display occasional `#NAME?` warnings because certain native Microsoft 365 / Excel 2021+ dynamic array functions behave differently in Google Sheets. These warnings are preview-only and do not occur in Microsoft Excel. Download the `.xlsx` workbook and open it in **desktop Microsoft Excel** for full automated functionality.
 
 ---
 
@@ -53,33 +55,39 @@ Want to inspect the layout, worksheets, and live structure before grabbing the `
 You do not need an industrial engineering background or advanced spreadsheet skills to run structured Material Requirements Planning (MRP). Follow this 4-step workflow to test the logic in the free browser sandbox, then copy your own workshop data into the downloadable Excel file.
 
 ### Step 1: Set Your Basic Shift, Safety Stock & Kanban Rules
+
 Open the central setup sheet (`01_SYS`) and enter your workshop basics: shift hours, shifts per day, safety stock buffer percentage, Kanban reorder trigger, and scrap tolerance. Every downstream **MRP shortage calculation** and **reorder priority alert** adjusts automatically.
 
 ### Step 2: Paste Your Part List, Workstations & Bill of Materials (BOM)
+
 Paste your component list (part numbers, upstream fabrication source such as Laser, Bending, or CNC Machining, standard package quantity, and Kanban bin location) along with your parent-child **welding assembly BOM recipes**. Built to handle ~500 individual parts and ~50 parent assemblies right out of the box.
 
 ### Step 3: Enter Today's Shift Schedule for Instant Shortage & Picking Lists
+
 Select the production date, shift, welding station, target assembly, and planned quantity. The pre-built calculation engine instantly explodes the schedule into exact child-part demand, nets it against available **Kanban supermarket stock**, flags bottlenecks, and generates a prioritized **trolley kitting checklist**.
 
 ### Step 4: Log Actual Shift Output & Scrap to Auto-Update Tomorrow's Inventory
+
 At the end of the shift, record completed good assemblies and any scrapped units. The workbook automatically backflushes consumed parts and refreshes your starting stock balances for the next shift.
 
 ---
 
-## From Messy Spreadsheets to Total Shop-Floor Control in 60 Seconds
+## Built for SMB Value: Simple Excel Control Without Paying for Software Bloat
 
-Building multi-level **BOM demand explosions**, **committed-inventory netting**, **trolley capacity checks**, and **scrap backflushing** from scratch takes weeks of supply-chain modeling. **With this workbook, you do not have to build a single formula or debug a single cell.**
+Building multi-level **BOM demand explosions**, **committed-inventory netting**, **trolley capacity checks**, and **scrap backflushing** from scratch takes weeks of supply-chain modeling—and buying enterprise ERP software forces small shops to pay thousands of dollars a year for complicated modules they never use.
 
-Every dynamic array lookup, validation guard, and dashboard rollup is already wired together for you:
+With this workbook, **you get the exact shop-floor control you actually need in a familiar Excel file—without writing a single formula or paying recurring software fees**:
 
 1. **Zero Formula Dragging—Just Paste & Decide:** Forget dragging `VLOOKUP` formulas down hundreds of rows and praying nothing breaks. Paste your part numbers, BOM list, and shift schedule directly into the input tables, and the entire control board recalculates itself.
 2. **Walk Into Morning Meetings with Executive-Level Clarity:** Even if you are managing production planning for the first time, you can pinpoint today's exact material bottlenecks in **under 60 seconds**—giving your welders, material handlers, and upstream operators clear instructions instead of guesses.
 3. **100% Offline, Macro-Free & IT-Friendly:** Built exclusively with native **Excel 2021+ / Microsoft 365 dynamic arrays** and **zero VBA macros**. Your proprietary BOMs, part numbers, and production volumes stay completely private on your local computer with zero security pop-ups or cloud subscriptions.
-4. **Why Is This Complete System Free (Pay What You Want)?**  
-   This workbook is our flagship entry toolkit at **[Theseus Workshop](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)**. We offer the full `.xlsx` system on a **Free / Pay What You Want ($0+)** basis so you can experience our "plug-and-play decision tool" engineering standard on your own shop floor with zero risk. Download it for `$0` today—or chip in whatever it is worth to you—and when you need the same 60-second clarity for job costing, capacity planning, pricing, or cash flow, you will know where to find the rest of our toolkit.
+4. **Why Is This Early Access Release Free / Pay What You Want (`$0+`)? (Planned Full Release: `$59`)**
+   This workbook is currently in its **early development stage** at [**Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README), and we are **continuously updating and refining it** toward a complete, polished, easy-to-use Excel product (planned full-featured retail price: **`$59` one-time**—designed as a budget-friendly, high-value alternative so SMBs never have to overpay for bloated ERP software).
+   We are releasing Early Access on a **Free / Pay What You Want (`$0+`)** basis because we want real workshop managers and first-time planners to **test it early, get immediate value at zero risk, and tell us what to improve next**. Grab it for `$0` today—or chip in whatever feels fair to support ongoing development—and share your workflow suggestions so future updates solve your exact shop-floor bottlenecks.
 
-👉 **[Download the Full Automated Shop-Floor MRP & Production Planning Excel Workbook (.xlsx) — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)**  
-*(Want to click around first? **[Try the Free Interactive Browser Sandbox Here](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)**)*
+👉 [**Download Early Access of the Shop-Floor MRP & Production Planning Excel Workbook (`.xlsx`) — Free / Pay What You Want (`$0+`, Planned Full Release: `$59`)**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
+
+*(Want to click around first? [**Try the Free Interactive Browser Sandbox Here**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/))*
 
 ---
 
@@ -87,39 +95,43 @@ Every dynamic array lookup, validation guard, and dashboard rollup is already wi
 
 Most small and midsize workshops do not lose margin because they lack customer orders—they lose it to **five silent shop-floor blind spots** between fabrication and final assembly. Here is the plain-English operational math behind what this template protects you from:
 
-### 1. The "95% Complete Kit" Trap (Why One Missing $2 Bracket Stops a $5,000 Order)
-- **The Reality:** Assembly is all-or-nothing. If a welded frame needs 15 parts and 14 are sitting at the booth, your real readiness is **0%, not 93%**. Scheduling shifts based only on finished-goods orders almost guarantees discovering a missing bushing or bracket only after the welder is already clocked onto the job.
-- **How the Workbook Fixes It (BOM-Driven Demand Explosion):** Enter the planned assembly quantity and the engine automatically translates it into every required child part, flagging missing components *before* labor is assigned.
+### 1. The "95% Complete Kit" Trap (Why One Missing `$2` Bracket Stops a `$5,000` Order)
+
+* **The Reality:** Assembly is all-or-nothing. If a welded frame needs 15 parts and 14 are sitting at the booth, your real readiness is **0%, not 93%**. Scheduling shifts based only on finished-goods orders almost guarantees discovering a missing bushing or bracket only after the welder is already clocked onto the job.
+* **How the Workbook Fixes It (BOM-Driven Demand Explosion):** Enter the planned assembly quantity and the engine automatically translates it into every required child part, flagging missing components *before* labor is assigned.
 
 ### 2. The "In Stock on Paper" Illusion (Double-Booking Parts Across Shifts)
-- **The Reality:** Basic inventory sheets only show total stock in the building. If you have `100 base plates` on the shelf, Morning Shift Job A needs `60`, and Afternoon Shift Job B needs `60`, a simple spreadsheet tells you both jobs look fine (`60 <= 100`)—until the afternoon shift crashes halfway through.
-- **How the Workbook Fixes It (Committed Inventory Netting):** The model deducts stock already allocated to active shifts and trolleys from physical on-hand totals, showing **true net available inventory** so you never double-promise the same parts.
+
+* **The Reality:** Basic inventory sheets only show total stock in the building. If you have `100 base plates` on the shelf, Morning Shift Job A needs `60`, and Afternoon Shift Job B needs `60`, a simple spreadsheet tells you both jobs look fine (`60 <= 100`)—until the afternoon shift crashes halfway through.
+* **How the Workbook Fixes It (Committed Inventory Netting):** The model deducts stock already allocated to active shifts and trolleys from physical on-hand totals, showing **true net available inventory** so you never double-promise the same parts.
 
 ### 3. Treating Upstream Machines Like an Instant ATM (Lost Setup Capacity)
-- **The Reality:** Laser cutters, CNC punch presses, and press brakes require tooling setup and sheet nesting. When a supervisor discovers an empty bin mid-shift and yells for an emergency rush batch of 10 brackets, tearing down an active press brake setup can wipe out **15% to 30% of daily machine capacity**.
-- **How the Workbook Fixes It (Threshold-Based Kanban Pull Signals):** The spreadsheet compares upcoming shift demand against your safety stock thresholds and ranks restock urgency (`Critical`, `Warning`, `Normal`) grouped by upstream machine type—giving upstream teams clean batch lists hours before bins hit zero.
+
+* **The Reality:** Laser cutters, CNC punch presses, and press brakes require tooling setup and sheet nesting. When a supervisor discovers an empty bin mid-shift and yells for an emergency rush batch of 10 brackets, tearing down an active press brake setup can wipe out **15% to 30% of daily machine capacity**.
+* **How the Workbook Fixes It (Threshold-Based Kanban Pull Signals):** The spreadsheet compares upcoming shift demand against your safety stock thresholds and ranks restock urgency (`Critical`, `Warning`, `Normal`) grouped by upstream machine type—giving upstream teams clean batch lists hours before bins hit zero.
 
 ### 4. Turning Welding Booths into Cluttered Storage Aisles (Hidden Searching Costs)
-- **The Reality:** Pushing partial kits onto the line just to "keep things moving" turns high-value welding cells into messy staging areas. Skilled welders end up burning **30 to 45 minutes per shift** hunting for missing components or shuffling unfinished frames.
-- **How the Workbook Fixes It (Kit-Readiness Gating & Trolley Capacity Checks):** Picking lists tie directly to physical trolleys and container limits. Trolleys are flagged `Blocked` or `Partly Kitted` until full pack quantities are ready, keeping half-baked kits off the production line.
+
+* **The Reality:** Pushing partial kits onto the line just to "keep things moving" turns high-value welding cells into messy staging areas. Skilled welders end up burning **30 to 45 minutes per shift** hunting for missing components or shuffling unfinished frames.
+* **How the Workbook Fixes It (Kit-Readiness Gating & Trolley Capacity Checks):** Picking lists tie directly to physical trolleys and container limits. Trolleys are flagged `Blocked` or `Partly Kitted` until full pack quantities are ready, keeping half-baked kits off the production line.
 
 ### 5. Unrecorded Scrap Quietly Creating "Phantom Inventory"
-- **The Reality:** Every shop generates occasional weld rejects or setup scrap. When an operator scraps 4 brackets and grabs 4 replacements from the Kanban rack without recording it, your book inventory drifts by 4 units. Within weeks, your spreadsheet claims parts are in stock while the physical bin sits empty.
-- **How the Workbook Fixes It (Automated Shift Scrap Backflushing):** Recording both good assemblies and scrapped units at shift end automatically deducts theoretical BOM usage *plus* scrap from live inventory—keeping spreadsheet balances locked to shop-floor reality.
+
+* **The Reality:** Every shop generates occasional weld rejects or setup scrap. When an operator scraps 4 brackets and grabs 4 replacements from the Kanban rack without recording it, your book inventory drifts by 4 units. Within weeks, your spreadsheet claims parts are in stock while the physical bin sits empty.
+* **How the Workbook Fixes It (Automated Shift Scrap Backflushing):** Recording both good assemblies and scrapped units at shift end automatically deducts theoretical BOM usage *plus* scrap from live inventory—keeping spreadsheet balances locked to shop-floor reality.
 
 ---
 
-## Comparison: Manual Spreadsheets vs. This Automated Shop-Floor MRP Excel System
+## Comparison: Manual Spreadsheets vs. Bloated ERP vs. This SMB Excel MRP System
 
-| Operational Area | Ad-Hoc Manual Spreadsheets | This Automated Shop-Floor MRP Excel System |
-| :--- | :--- | :--- |
-| **Setup & Formula Maintenance** | **Hours of Broken `VLOOKUP` Fixes:** Adding new rows or parts breaks cell links and demands constant manual formula dragging. | **Zero-Maintenance Paste & Go:** Powered by native Microsoft 365 / Excel 2021+ dynamic arrays that expand and recalculate automatically. |
-| **Shortage Detection** | **Mid-Shift Line Stops:** Missing child components are discovered by welders during fixture setup. | **Pre-Shift BOM Explosion & Netting:** Schedules auto-explode into child part requirements, exposing exact shortages before work hits the floor. |
-| **Work-in-Process (WIP) Visibility** | **Single-Column Stock Blindness:** Inventory shows as one lump sum while staff hunt across racks and booths. | **Multi-Stage Physical Tracking:** Clearly separates stock across **Kanban supermarkets**, **loaded trolleys**, and **active welding stations**. |
-| **Upstream Fabrication Priority** | **Verbal Expediting & Firefighting:** Laser, bending, and CNC teams get hit with chaotic rush notes. | **Automated Pull Replenishment:** Prioritizes restock lists (`Normal`, `Warning`, `Critical`) grouped by upstream work center. |
-| **Line-Side Kitting & Dispatch** | **Partial Kits & Congestion:** Incomplete pallets clutter welding cells and stall changeovers. | **Strict Kit Readiness Gating:** Enforces standard pack quantities (SPQ) and labels trolleys `Ready`, `Partly Kitted`, or `Blocked` before dispatch. |
-| **Scrap & Stock Accuracy** | **Phantom Inventory Drift:** Unlogged scrap and rework push book stock out of sync within days. | **Automated Shift Backflushing:** Good output and scrap logs directly update live net supermarket balances. |
-| **Cost, Risk & Privacy** | **High Hidden Labor Cost or Expensive SaaS:** Waste 10+ hours/week fixing sheets or pay thousands/year for cloud ERP seats. | **Free ($0+ / Pay What You Want) & 100% Offline:** Download risk-free, run locally on your desktop forever, with zero cloud data exposure. |
+| Operational Area | Ad-Hoc Manual Spreadsheets | Heavy Cloud ERP / MES Subscriptions | This SMB Excel MRP System (Early Access) |
+| :--- | :--- | :--- | :--- |
+| **Setup & Maintenance** | **Hours of Broken `VLOOKUP` Fixes:** Adding new rows breaks cell links and requires constant manual dragging. | **Months of Implementation:** Requires IT consultants, rigid training, and complex workflows your team resists. | **Zero-Maintenance Paste & Go:** Native Microsoft 365 / Excel 2021+ dynamic arrays expand and update automatically. |
+| **Shortage Detection** | **Mid-Shift Line Stops:** Missing child parts are discovered by welders during fixture setup. | **Over-Engineered Menus:** Buried across multiple paid modules and slow web screens. | **Pre-Shift BOM Explosion & Netting:** Schedules auto-explode into child part demand before work hits the floor. |
+| **Work-in-Process (WIP) Visibility** | **Single-Column Stock Blindness:** Inventory shows as one lump sum while staff hunt across racks. | **Requires Barcode/Scanner Add-Ons:** Extra hardware and seat licenses just to track floor bins. | **Multi-Stage Physical Tracking:** Clearly separates stock across **Kanban supermarkets**, **loaded trolleys**, and **welding stations**. |
+| **Upstream Fabrication Priority** | **Verbal Expediting & Firefighting:** Laser, bending, and CNC teams get hit with chaotic rush notes. | **Complex Scheduling Rules:** Hard for small shops to adapt to fast daily shift changes. | **Automated Pull Replenishment:** Prioritizes restock lists (`Normal`, `Warning`, `Critical`) grouped by upstream work center. |
+| **Scrap & Stock Accuracy** | **Phantom Inventory Drift:** Unlogged scrap pushes book stock out of sync within days. | **Heavy Transaction Overhead:** Slow multi-step logging discourages floor operators from entering data. | **60-Second Shift Backflushing:** Good output and scrap logs directly update live net supermarket balances. |
+| **Cost, Value & Privacy** | **High Hidden Labor Cost:** Waste 10+ hours/week fixing sheets while risking late shipments. | **Expensive Recurring Bloat:** Thousands per year for features small workshops never use. | **Unbeatable SMB Value:** **Free / PWYW (`$0+`) during Early Access** (planned **`$59` one-time** full release)—100% offline, zero subscriptions. |
 
 ---
 
@@ -127,48 +139,53 @@ Most small and midsize workshops do not lose margin because they lack customer o
 
 ### Practical Workflows by Role
 
-- **Small Factory Owners, Job-Shop Managers & First-Time Planners:** Replace whiteboards, sticky notes, and gut feel with a clean **manufacturing inventory and production tracking Excel template** that tells you exactly what to fabricate and kit today.
-- **Production Planners, Schedulers & Dispatchers:** Use a **daily production scheduling Excel template** to balance targets across robotic welding cells and manual MIG/TIG booths while confirming 100% part readiness before release.
-- **Material Planners, Inventory Controllers & Buyers:** Run a lightweight **Excel MRP template and multi-level BOM explosion calculator** to convert assembly plans into exact part demand and prioritized restock alerts in seconds.
-- **Warehouse Supervisors, Lean Practitioners & Milk-Run Teams:** Standardize **Kanban inventory bins**, container pack sizes, and **trolley kitting checklists** so every delivery arrives complete at the point of use.
-- **Welding Foremen & Shift Supervisors:** Review station readiness in 60 seconds during shift handovers and record actual output plus scrap without touching a single formula.
-- **Operations Analysts & Industrial Engineers:** Deploy a transparent, **macro-free (`no VBA`) Microsoft 365 dynamic array workbook** that bridges rigid weekly ERP exports with fast-moving daily shop-floor execution.
+* **Small Factory Owners, Job-Shop Managers & First-Time Planners:** Replace whiteboards, sticky notes, and gut feel with a simple, cost-friendly **manufacturing inventory and production tracking Excel template** that tells you exactly what to fabricate and kit today.
+* **Production Planners, Schedulers & Dispatchers:** Use a **daily production scheduling Excel template** to balance targets across robotic welding cells and manual MIG/TIG booths while confirming 100% part readiness before release.
+* **Material Planners, Inventory Controllers & Buyers:** Run a lightweight **Excel MRP template and multi-level BOM explosion calculator** to convert assembly plans into exact part demand and prioritized restock alerts in seconds.
+* **Warehouse Supervisors, Lean Practitioners & Milk-Run Teams:** Standardize **Kanban inventory bins**, container pack sizes, and **trolley kitting checklists** so every delivery arrives complete at the point of use.
+* **Welding Foremen & Shift Supervisors:** Review station readiness in 60 seconds during shift handovers and record actual output plus scrap without touching a single formula.
+* **Operations Analysts & Industrial Engineers:** Deploy a transparent, **macro-free (`no VBA`) Microsoft 365 dynamic array workbook** that bridges rigid weekly ERP exports with fast-moving daily shop-floor execution.
 
 ### Ideal Manufacturing Environments
-Purpose-built for **High-Mix, Low-Volume (HMLV) discrete manufacturing** and batch fabrication shops:
-- **Welding & Metal Fabrication Job Shops** (MIG, TIG, Spot, and Robotic Welding Cells)
-- **Sheet Metal Fabrication Workshops** (Laser Cutting, Turret Punching, CNC Press Brake Bending)
-- **Heavy Equipment, Agricultural & Construction Machinery Sub-Assembly Plants**
-- **Automotive Tier-2 / Tier-3 Stamping, Frame & Structural Bracket Suppliers**
-- **Custom Industrial Enclosures, Racks, Trailers & Structural Steel Fabricators**
+
+Purpose-built for **High-Mix, Low-Volume (HMLV) discrete manufacturing** and small-to-midsize batch fabrication shops:
+
+* **Welding & Metal Fabrication Job Shops** (MIG, TIG, Spot, and Robotic Welding Cells)
+* **Sheet Metal Fabrication Workshops** (Laser Cutting, Turret Punching, CNC Press Brake Bending)
+* **Heavy Equipment, Agricultural & Construction Machinery Sub-Assembly Plants**
+* **Automotive Tier-2 / Tier-3 Stamping, Frame & Structural Bracket Suppliers**
+* **Custom Industrial Enclosures, Racks, Trailers & Structural Steel Fabricators**
 
 ### Intentional Scope Boundaries
-To stay fast, transparent, and usable on day one without IT overhead, this workbook is deliberately focused:
-- **What It Is:** A plug-and-play tactical shop-floor execution workbook linking shift schedules, BOM demand math, Kanban balances, trolley kitting, and shift scrap backflushing in Microsoft Excel.
-- **What It Is Not:** An accounting general ledger, a full enterprise ERP suite (like SAP or NetSuite), a PLC/AGV robot controller, or a real-time machine-sensor SCADA platform.
+
+To stay fast, simple, cost-friendly, and usable on day one without software bloat, this workbook is deliberately focused:
+
+* **What It Is:** A plug-and-play tactical shop-floor execution workbook linking shift schedules, BOM demand math, Kanban balances, trolley kitting, and shift scrap backflushing in Microsoft Excel.
+* **What It Is Not:** An accounting general ledger, a heavy enterprise ERP suite (like SAP or NetSuite), a PLC/AGV robot controller, or a real-time machine-sensor SCADA platform.
 
 ---
 
-## About Theseus Workshop & Our Plug-and-Play Business Decision Toolkits
+## About Theseus Workshop & Our Cost-Friendly SMB Decision Toolkits
 
-Most operational spreadsheets fail because they are built like static data tables—leaving busy managers spending more time fixing broken cells than making decisions.
+Most small businesses either overpay for complicated software filled with features they never use, or waste hours wrestling with broken spreadsheets.
 
-**[Theseus Workshop](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)** builds lightweight, ready-to-use Excel decision toolkits under one engineering rule: **"Pure utility. Zero fluff."** Every workbook is designed around a single practical standard:
+[**Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README) builds lightweight, cost-friendly Excel decision toolkits under one practical rule: **"Pure utility. Zero fluff."** Every workbook is designed around a single standard:
 
-> *"Connect the exact operational numbers that matter so any practitioner or business owner can paste their data and make a confident scheduling, costing, pricing, or staffing decision in under 60 seconds."*
+> *"Connect the exact operational numbers that matter so any SMB owner or practitioner can paste their data and make a confident scheduling, costing, pricing, or staffing decision in under 60 seconds—without paying for enterprise software bloat."*
 
-### Ready to Grab Your Copy or Explore More Decision Toolkits?
+### Ready to Grab Early Access or Explore More SMB Decision Toolkits?
 
-- 🎁 **[Download This Shop-Floor Material Flow Control & MRP Excel Template (.xlsx) — Free / Pay What You Want ($0+)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)**
-- 🖥️ **[Test the Free Interactive Browser Sandbox First](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)**
-- 🧰 **[Browse the Full Theseus Workshop Storefront (theseusworkshop.com) — Plug-and-Play Excel Toolkits for Manufacturing, Costing, Operations & Financial Decisions](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)**
+* 🎁 [**Download Early Access of This Shop-Floor MRP & Kanban Excel Template (`.xlsx`) — Free / Pay What You Want (`$0+`, Planned `$59` Full Release)**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
+* 🖥️ [**Test the Free Interactive Browser Sandbox First**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)
+* 💬 [**Share Early-Tester Feedback & Feature Ideas to Shape Future Updates**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* 🧰 [**Browse the Full Theseus Workshop Storefront (theseusworkshop.com) — Simple, Cost-Friendly Excel Toolkits for Manufacturing, Costing, Operations & Financial Decisions**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)
 
 ---
 
-## Technical Architecture & Documentation
+## Technical Details
 
 <details>
-<summary><strong>Click to expand:</strong> Full 10-sheet architecture, formula patterns, data validation rules & edge-case engineering notes (for technical reviewers & Excel practitioners)</summary>
+<summary>For technical reviewers, Excel practitioners, and manufacturing collaborators</summary>
 
 <details>
 <summary><strong>Workbook Architecture</strong></summary>
@@ -1279,44 +1296,48 @@ These boundaries should be considered when deciding whether the framework is sui
 
 ---
 
-## More Plug-and-Play Decision Toolkits from Theseus Workshop
+## More Cost-Friendly SMB Decision Toolkits from Theseus Workshop
 
-If this free workbook saved you time on the shop floor, explore our wider library of ready-to-use Excel decision tools across manufacturing, costing, workforce planning, and operations—or **[visit the full Theseus Workshop storefront](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)**:
+If this Early Access workbook saved you time on the shop floor, explore our wider library of simple, ready-to-use Excel decision tools across manufacturing, costing, workforce planning, and operations—or [**visit the full Theseus Workshop storefront**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README):
 
 ### Manufacturing, Inventory & Supply Chain
-- **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — *Is labor capacity being utilized efficiently, or do you need different staffing and scheduling?* Transform production plans and labor data into capacity utilization, labor cost allocation, and staffing decisions.
-- **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — *Why does SKU-level landed cost differ from freight invoices, and where is margin eroding?* Reconcile and benchmark landed cost allocations across freight, duties, and accounting logic.
-- **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — *Are warehouse billing charges accurate and auditable?* Convert storage, handling, and transport records into transparent customer billing statements.
-- **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — *What is your Cin7 operating data actually telling you?* Translate Cin7 inventory and operations exports into clear business performance insights.
+
+* [**manufacturing-capacity-planning-template**](https://github.com/HyVoid/manufacturing-capacity-planning-template) — *Is labor capacity being utilized efficiently, or do you need different staffing and scheduling?* Transform production plans and labor data into capacity utilization, labor cost allocation, and staffing decisions.
+* [**landed-cost-calculator-excel**](https://github.com/HyVoid/landed-cost-calculator-excel) — *Why does SKU-level landed cost differ from freight invoices, and where is margin eroding?* Reconcile and benchmark landed cost allocations across freight, duties, and accounting logic.
+* [**warehouse-billing-excel-template**](https://github.com/HyVoid/warehouse-billing-excel-template) — *Are warehouse billing charges accurate and auditable?* Convert storage, handling, and transport records into transparent customer billing statements.
+* [**cin7-excel-reporting-template**](https://github.com/HyVoid/cin7-excel-reporting-template) — *What is your Cin7 operating data actually telling you?* Translate Cin7 inventory and operations exports into clear business performance insights.
 
 ### Costing, Bidding & Project Cash Flow
-- **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — *What is a defensible, auditable bid price for this commercial MEP project?* Estimate and track commercial MEP costs from takeoff to final bid submission.
-- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — *How will project cash flow and planned progress unfold over time?* Convert construction schedules and bid-item registers into automated S-curves and time-phased cost forecasts.
-- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — *Which active projects are drifting on time, cost, or margin?* Analyze project labor allocation and profitability across active portfolios.
+
+* [**commercial-hvac-plumbing-bid-estimator**](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator) — *What is a defensible, auditable bid price for this commercial MEP project?* Estimate and track commercial MEP costs from takeoff to final bid submission.
+* [**Schedule-Driven-Construction-Cash-Curve-Workbook**](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook) — *How will project cash flow and planned progress unfold over time?* Convert construction schedules and bid-item registers into automated S-curves and time-phased cost forecasts.
+* [**project-time-tracking-excel-template**](https://github.com/HyVoid/project-time-tracking-excel-template) — *Which active projects are drifting on time, cost, or margin?* Analyze project labor allocation and profitability across active portfolios.
 
 ### Workforce, Scheduling & Team Performance
-- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — *Which departments are burning through contracted capacity before overtime spirals?* Consolidate payroll spending, contracted hours, overtime ratios, and utilization into one capacity framework.
-- **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — *Can your current crew handle overlapping project shifts?* Forecast crew demand and staffing gaps across a 12-month horizon.
-- **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — *Which projects or team members need early intervention before deadlines slip?* Connect annual work planning, execution tracking, and weighted performance evaluations in one workflow.
+
+* [**workforce-planning-payroll-excel-dashboard**](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard) — *Which departments are burning through contracted capacity before overtime spirals?* Consolidate payroll spending, contracted hours, overtime ratios, and utilization into one capacity framework.
+* [**crew-scheduling-excel-template**](https://github.com/HyVoid/crew-scheduling-excel-template) — *Can your current crew handle overlapping project shifts?* Forecast crew demand and staffing gaps across a 12-month horizon.
+* [**employee-performance-dashboard-excel**](https://github.com/HyVoid/employee-performance-dashboard-excel) — *Which projects or team members need early intervention before deadlines slip?* Connect annual work planning, execution tracking, and weighted performance evaluations in one workflow.
 
 ### Hospitality, Property & Specialized Operations
-- **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — *Which operational gap is leaking the most cafe revenue?* Turn structured store observations into a weighted diagnostic score, financial leakage estimate, and corrective action plan.
-- **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — *Are hidden modifier pricing errors hurting menu margins?* Centralize restaurant menu configurations, modifier pricing rules, and POS-ready data in one source of truth.
-- **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — *Which rental units are losing revenue to undetected vacancy?* Turn booking records into live occupancy tracking, vacancy alerts, and turnover actions.
-- **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — *Are HOA funds allocated correctly and staying on budget?* Categorize transactions and generate clear budget variance reports.
-- **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — *What is your true total cost of homeownership?* Track mortgage, utilities, maintenance, and capital improvements in one place.
-- **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — *Which wedding tasks, vendors, and budgets need coordination?* Manage vendor timelines, checklists, and budget control end to end.
+
+* [**Caf-audit-tool-for-efficient-reviews**](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews) — *Which operational gap is leaking the most cafe revenue?* Turn structured store observations into a weighted diagnostic score, financial leakage estimate, and corrective action plan.
+* [**Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit**](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit) — *Are hidden modifier pricing errors hurting menu margins?* Centralize restaurant menu configurations, modifier pricing rules, and POS-ready data in one source of truth.
+* [**rental-property-management-excel-template**](https://github.com/HyVoid/rental-property-management-excel-template) — *Which rental units are losing revenue to undetected vacancy?* Turn booking records into live occupancy tracking, vacancy alerts, and turnover actions.
+* [**hoa-budget-accounting-spreadsheet**](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet) — *Are HOA funds allocated correctly and staying on budget?* Categorize transactions and generate clear budget variance reports.
+* [**homeowner-management-excel-template**](https://github.com/HyVoid/homeowner-management-excel-template) — *What is your true total cost of homeownership?* Track mortgage, utilities, maintenance, and capital improvements in one place.
+* [**wedding-planner**](https://github.com/HyVoid/wedding-planner) — *Which wedding tasks, vendors, and budgets need coordination?* Manage vendor timelines, checklists, and budget control end to end.
 
 ---
 
-## Questions, Feedback & Product Updates
+## Early Access Feedback, Questions & Product Updates
 
-This repository is part of the **Theseus Workshop** collection of lightweight, reusable business decision-support tools. Feedback is welcome—including usage questions, workflow gaps, reproducible calculation issues, and feature ideas.
+Because this workbook is in its **early development phase** and actively updated toward our full **`$59` SMB release**, your real-world shop-floor feedback matters tremendously. Whether you spot a formula edge case, need help adapting a rule, or want to request a feature that would save your team time, we would love to hear from you:
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Please include the workbook/tool version, relevant workflow area, expected vs. actual result, and reproducible steps.
+* **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+* **Early-tester feedback & feature ideas:** [Share an idea to shape future updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* **Product updates & roadmap milestones:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+* **Technical bugs:** Use the **Report a bug** issue form in this repository. Please include the workbook/tool version, relevant workflow area, expected vs. actual result, and reproducible steps.
 
 Do not submit real production orders, customer part numbers, supplier terms, factory layouts, or confidential manufacturing BOMs. Use made-up part IDs and a small synthetic BOM.
 
