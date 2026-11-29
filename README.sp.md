@@ -1,206 +1,215 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Sistema de Control de Flujo de Materiales en Planta: Plantilla Excel de MRP, Calculadora de Explosión de BOM, Rastreador de Inventario Kanban y Hoja de Cálculo de Planificación de Producción de Soldadura
+# Sistema de Control de Flujo de Materiales en Planta: Plantilla Excel MRP, Calculadora de Explosión de BOM, Control de Inventario Kanban y Planificación de Producción de Soldadura
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/a63af286-1115-4c2c-aa06-6d7e04aba1e4" />
 
-
-**Un rastreador de inventario de manufactura listo para usar, una calculadora de explosión de BOM multinivel, una hoja de cálculo de reabastecimiento de supermercado Kanban y una plantilla Excel de programación de producción diaria para talleres de fabricación y soldadura de metales.**
+**Una plantilla Excel sencilla y económica de control de inventario de manufactura, explosión multinivel de lista de materiales (BOM), reposición de supermercado Kanban y programación diaria de producción para PyMEs y talleres de soldadura y fabricación metálica — actualmente en Acceso Anticipado (`$0+` / Paga lo que quieras; precio previsto de la versión completa: `$59` pago único).**
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
-![Platform: Free Web Tool + Microsoft Excel (.xlsx)](https://img.shields.io/badge/Platform-Free%20Web%20Tool%20%2B%20Excel%20(.xlsx)-217346)
-![Compatibility: Excel 2021+ & Microsoft 365](https://img.shields.io/badge/Compatibility-Excel%202021%2B%20%26%20M365%20Dynamic%20Arrays-2251FF)
-![Category: Manufacturing MRP & Production Control](https://img.shields.io/badge/Category-Manufacturing%20MRP%20%26%20WIP%20Tracker-0A66C2)
+![Stage: Acceso Anticipado — Gratis / PWYW ($0+)](https://img.shields.io/badge/Acceso%20Anticipado-Gratis%20%2F%20PWYW%20(%240%2B)%20%7C%20Versi%C3%B3n%20completa%3A%20%2459-10B981)
+![Platform: Herramienta Web Gratis + Microsoft Excel (.xlsx)](https://img.shields.io/badge/Plataforma-Web%20Gratis%20%2B%20Excel%20(.xlsx)-217346)
+![Compatibility: Excel 2021+ & Microsoft 365](https://img.shields.io/badge/Compatibilidad-Excel%202021%2B%20%26%20M365%20Matrices%20Din%C3%A1micas-2251FF)
+![Category: MRP Manufactura PyME & Control WIP](https://img.shields.io/badge/Categor%C3%ADa-MRP%20Manufactura%20PyME%20%26%20Control%20WIP-0A66C2)
 
-**El Sistema de Control de Flujo de Materiales en Planta** es una **plantilla Excel de MRP** lista para usar, una **hoja de cálculo de control de inventario de manufactura** y una **calculadora gratuita de planificación de producción basada en navegador** diseñada para talleres de trabajo de metales, fabricantes de metal y operaciones de soldadura. Convierte los programas de producción por turno en requisitos exactos de piezas de la **lista de materiales (BOM)**, **alertas de reabastecimiento de contenedores Kanban**, **listas de verificación de preparación de carritos junto a la línea** y **consumo retroactivo de merma de trabajo en proceso (WIP)**. Los fabricantes pequeños y medianos y los planificadores primerizos pueden eliminar faltas de piezas inesperadas, detener los retrasos de soldadura a mitad de turno y reemplazar hojas de cálculo manuales defectuosas en menos de 1 minuto sin pagar suscripciones de software ERP o MES complejas.
+**Shop-Floor Material Flow Control System** es una **plantilla Excel MRP lista para usar**, una **hoja de cálculo para el control de inventarios en planta** y una **calculadora gratuita en navegador para planificación de producción**, diseñada específicamente para talleres PyME, talleres de chapa metálica y operaciones de soldadura. Pega tu programación diaria de turnos y deja que el libro calcule automáticamente los **requerimientos exactos de piezas por lista de materiales (BOM)**, las **alertas de reposición de contenedores Kanban**, las **listas de surtido (kitting) para carritos a pie de línea** y la **descarga automática de inventario en proceso (WIP) y merma (scrap)**.
 
-> ### Acceso Rápido: Sandbox Gratuito en Línea y Sistema Excel Descargable
+Pensado para dueños de taller, supervisores y planificadores principiantes que buscan **control real, simple y rentable en planta — sin contratar consultores, sin programar fórmulas complejas y sin pagar suscripciones de software ERP/MES llenas de funciones que tu taller nunca usará**.
+
+> ### Acceso Rápido: Prueba el Acceso Anticipado Gratis (`$0+` / Paga lo que quieras) y ayuda a dar forma a la versión completa de `$59`
 >
-> - **Aplicación Web Interactiva Gratuita (Prueba Instantánea en el Navegador):** Pruebe el flujo de trabajo en línea gratis con datos de muestra de manufactura precargados. Sin instalación ni registro de cuenta.  
->   👉 **[Lanzar la Herramienta Web Gratuita de MRP en Planta, Explosión de BOM y Calculadora Kanban](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)**
+> * **Descarga el libro de Excel sin conexión (`.xlsx`) — Acceso Anticipado Gratis / Paga lo que quieras (`$0+`):** Actualmente en fase inicial de desarrollo y en actualización continua hacia un producto Excel completo y facilísimo de usar para PyMEs (**precio previsto de lanzamiento completo: `$59` pago único**). Pega tus propios códigos de piezas, ejecuta tu planificación diaria sin internet ni macros, y comparte tus comentarios para guiar las próximas mejoras.
 >
-> - **Libro de Trabajo de Microsoft Excel Reutilizable Sin Conexión (.xlsx para Operaciones Diarias de Fábrica):** Descargue la plantilla de hoja de cálculo completamente automatizada para pegar sus propios números de pieza, guardar sus datos maestros de BOM localmente y ejecutar la planificación de turnos repetible sin conexión. Respaldado por una **garantía incondicional de devolución del dinero de 30 días**.  
->   👉 **[Descargar la Plantilla Excel Lista para Usar de MRP en Planta, Explosión de BOM y Planificación de Producción (.xlsx)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)**
+>   👉 [**Obtener Acceso Anticipado a la Plantilla Excel de MRP en Planta, Explosión de BOM y Planificación (`.xlsx`) — Gratis / PWYW (`$0+`)**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
+>
+> * **Prueba el entorno web interactivo gratuito (Demo instantánea en navegador):** Evalúa el flujo de trabajo en segundos con datos de ejemplo precargados de un taller de soldadura, sin descargas ni registros.
+>
+>   👉 [**Abrir la Herramienta Web Gratuita de MRP en Planta, Explosión de BOM y Kanban**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)
 
 ---
 
-## Lo Que Le Ayuda a Rastrear: De los Puntos de Dolor en Planta a Soluciones Excel Automatizadas
+## Deja de apagar incendios en planta: Problemas diarios resueltos automáticamente
 
-Si está buscando una **plantilla Excel de rastreador de inventario de manufactura**, una **calculadora de faltantes de BOM** o una **hoja de seguimiento de trabajo en proceso (WIP)**, este sistema reemplaza las suposiciones con cálculos automatizados previos al turno:
+Si buscas una **plantilla Excel de inventario de manufactura**, una **calculadora de faltantes de BOM** o una **hoja de seguimiento de producto en proceso (WIP)** que sea sencilla y accesible desde el primer minuto, así es como este libro transforma el caos diario en decisiones claras en 60 segundos:
 
-| Punto de Dolor Diario en Fábrica (Realidad de Principiantes y de Planta) | Intención de Búsqueda de Alta Frecuencia / Módulo Excel Integrado | Cómo Lo Resuelve Automáticamente Esta Hoja de Cálculo Lista para Usar |
+| Dolor de cabeza diario en planta | Módulo de control integrado en Excel | Cómo lo resuelve automáticamente esta plantilla lista para usar |
 | :--- | :--- | :--- |
-| **Los Soldadores Dejan de Trabajar Porque Falta un Soporte Pequeño** | **Hoja de Cálculo de Explosión de BOM Multinivel y Calculadora MRP** | Multiplica sus conjuntos de soldadura planificados por turno por cada componente hijo en su **lista de materiales (BOM)** para calcular la demanda exacta de piezas antes de que comience el turno. |
-| **Las Piezas Aparecen "En Stock" en el Papel, Pero Nadie Las Encuentra en la Planta** | **Rastreador de Inventario de Ubicación de Trabajo en Proceso (WIP) y Contenedores Kanban** | Separa los totales contables brutos del almacén en ubicaciones físicas específicas: buffers aguas arriba, **contenedores de supermercado Kanban**, carritos de entrega cargados y estaciones de soldadura activas. |
-| **Las Máquinas de Corte Láser y Plegado Son Interrumpidas por Pedidos Urgentes** | **Hoja Automatizada de Alertas de Faltantes de Material y Prioridad de Reorden** | Compara la demanda de material del turno contra los saldos actuales del supermercado y los umbrales de stock de seguridad, generando listas de reorden priorizadas (`Critical`, `Warning`, `Normal`) para las máquinas de láser, plegadora y CNC aguas arriba. |
-| **Los Manejadores de Material Empujan Kits de Piezas Incompletos a las Estaciones** | **Lista de Verificación de Preparación de Kits junto a la Línea y Rastreador de Despacho de Carritos** | Agrupa los componentes requeridos por estación de trabajo, tamaño de contenedor y capacidad del carrito, asignando estados claros de preparación (`Ready`, `Partly Kitted`, `Blocked`) antes de que cualquier carrito salga del área de staging. |
-| **La Merma de Soldadura No Registrada Arruina los Recuentos de Inventario con el Tiempo** | **Calculadora de Producción Planificada vs. Real y Consumo Retroactivo de Merma** | Deduce tanto los conjuntos buenos completados como la merma reportada en planta de sus saldos de inventario en vivo al final de cada turno, manteniendo los números de la hoja de cálculo alineados con los recuentos físicos de contenedores. |
-| **Los Supervisores Pasan Horas Actualizando Fórmulas Rotos entre Pestañas** | **Panel de Control de Producción y Faltantes Visual en Planta** | Consolida las tasas de cumplimiento del plan de turno, los principales cuellos de botella de componentes, los riesgos de desabastecimiento Kanban y las tareas de entrega internas en una sola pantalla de resumen automática. |
+| **Los soldadores se detienen porque falta un pequeño soporte** | **Explosión multinivel de BOM y calculadora MRP** | Multiplica tus ensambles programados por cada componente hijo en tu **lista de materiales (BOM)** para detectar piezas faltantes *antes* de que inicie el turno. |
+| **El sistema dice «En stock», pero nadie encuentra las piezas en el taller** | **Seguimiento de ubicaciones WIP y contenedores Kanban** | Separa el saldo global del almacén en ubicaciones físicas reales: buffers previos, **supermercado Kanban**, carritos cargados y estaciones activas de soldadura. |
+| **Las cortadoras láser y dobladoras sufren interrupciones por urgencias** | **Alertas automáticas de faltantes y prioridad de reposición** | Compara la demanda del turno frente al saldo del supermercado y el stock de seguridad, priorizando automáticamente (`Critical`, `Warning`, `Normal`) para corte láser, doblado y mecanizado CNC. |
+| **Los surtidores llevan kits incompletos a las estaciones de trabajo** | **Checklist de kitting a pie de línea y control de despacho de carritos** | Agrupa las piezas por estación, cantidad estándar por empaque (SPQ/SNP) y capacidad del carrito — marcando claramente cada carga como `Ready`, `Partly Kitted` o `Blocked` antes de salir. |
+| **La merma (scrap) no registrada corrompe silenciosamente el inventario** | **Registro de producción real vs. planificada y descuento de merma** | Descuenta automáticamente al final del turno tanto los ensambles buenos como el scrap reportado del inventario del supermercado, manteniendo el Excel alineado con los contenedores físicos. |
+| **Horas perdidas reparando fórmulas rotas entre pestañas** | **Dashboard de control de producción y cuellos de botella en una pantalla** | Actualiza automáticamente el cumplimiento del turno, los principales faltantes, riesgos de rotura Kanban y disponibilidad de carritos sin refrescos manuales. |
+
+### Vista previa de la hoja de cálculo antes de descargar
+
+¿Quieres explorar el diseño, las pestañas y la estructura en vivo antes de descargar el archivo `.xlsx`?
+
+👉 [**Ver vista previa en vivo en Google Sheets**](https://docs.google.com/spreadsheets/d/1N-N2VQVZUTa1m0OsQ1CC3GZeBjZcTMWj/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+
+> **Nota de compatibilidad:** Google Sheets puede mostrar ocasionalmente advertencias `#NAME?` debido a diferencias con las funciones nativas de matrices dinámicas de Microsoft 365 / Excel 2021+. Son avisos exclusivos de la vista previa y no ocurren en Microsoft Excel. Descarga el archivo `.xlsx` y ábrelo en **Microsoft Excel de escritorio** para disfrutar de toda la automatización.
 
 ---
 
-## Tutorial de Inicio Rápido: Cómo Ejecutar la Planificación de Producción y la Preparación de Materiales en 1 Minuto
+## Inicio Rápido en 1 Minuto: Ejecuta una planificación profesional sin ser ingeniero industrial
 
-No necesita un título en ingeniería industrial ni habilidades avanzadas de Excel para ejecutar la planificación de necesidades de material. Siga este flujo de trabajo de 4 pasos para probar la lógica en la herramienta web gratuita, y luego traslade sus operaciones diarias al libro de trabajo Excel automatizado.
+No necesitas un título de ingeniería industrial ni nivel avanzado de Excel para gestionar una Planificación de Requerimientos de Materiales (MRP) ordenada. Sigue este flujo de 4 pasos primero en la demo web gratuita y luego pega los datos de tu propio taller en el libro de Excel.
 
-### Paso 1: Configure Sus Reglas Básicas de Planta y de Stock de Seguridad
-**Intención de Búsqueda:** *Cómo configurar el stock de seguridad y las reglas de reabastecimiento Kanban en Excel*  
-Abra el panel de configuración e ingrese los números básicos de su taller: duración del turno, turnos por día, buffers mínimos de stock de seguridad, umbrales de disparo Kanban y porcentajes de merma permitidos. Cada **cálculo de faltantes MRP** y **alerta de reorden** aguas abajo se actualiza automáticamente según estas reglas.
+### Paso 1: Configura tus reglas básicas de turno, stock de seguridad y Kanban
 
-### Paso 2: Pegue Su Lista de Piezas, Estaciones de Trabajo y Lista de Materiales (BOM)
-**Intención de Búsqueda:** *Cómo construir una lista de materiales (BOM) de manufactura y una lista maestra de piezas*  
-Ingrese o pegue su catálogo de componentes (números de pieza, fuente de fabricación aguas arriba como corte láser o mecanizado CNC, cantidad de empaque estándar y ubicación del contenedor Kanban) junto con sus **recetas de conjuntos de soldadura** padre-hijo. La plantilla admite de fábrica aproximadamente 500 SKU de piezas individuales y 50 conjuntos padre.
+Abre la hoja central de configuración (`01_SYS`) e ingresa los datos básicos de tu taller: horas por turno, turnos por día, porcentaje de stock de seguridad, umbral de reposición Kanban y tolerancia de merma. Todos los **cálculos de faltantes MRP** y **alertas de prioridad** se ajustan solos.
 
-### Paso 3: Ingrese el Programa del Turno de Hoy para Generar Listas Automáticas de Faltantes y Picking
-**Intención de Búsqueda:** *Cómo calcular requisitos de material y generar listas de picking de almacén a partir de un programa de producción*  
-Seleccione su fecha de producción, turno, estación de soldadura objetivo, número de pieza del ensamblaje y cantidad planificada. El motor de cálculo integrado explota inmediatamente el programa en requisitos de piezas hijas, verifica el **inventario del supermercado Kanban** disponible, resalta los déficits exactos de piezas y construye una **lista de verificación de preparación de carritos** priorizada.
+### Paso 2: Pega tu catálogo de piezas, estaciones y lista de materiales (BOM)
 
-### Paso 4: Registre la Producción Real del Turno y Descargue la Plantilla Excel Reutilizable para Operaciones Diarias
-**Intención de Búsqueda:** *Cómo rastrear la producción planificada vs. real y realizar el consumo retroactivo del inventario en Excel*  
-Al final del turno, ingrese el número de conjuntos buenos terminados y las piezas desechadas. El modelo deduce automáticamente los materiales consumidos y actualiza su inventario inicial para el turno de mañana.
+Pega tu listado de componentes (códigos de pieza, proceso de origen como Láser, Doblado o Mecanizado CNC, cantidad estándar por empaque y ubicación Kanban) junto con tus **recetas BOM de ensambles soldados**. Configurado de fábrica para manejar ~500 piezas individuales y ~50 ensambles padre.
 
----
+### Paso 3: Ingresa el programa del turno de hoy para obtener faltantes y listas de surtido al instante
 
-### Convierta un Flujo de Trabajo de Manufactura Complejo en un Hábito de Copiar y Pegar de 1 Minuto
+Selecciona fecha de producción, turno, estación de soldadura, ensamble objetivo y cantidad planificada. El motor integrado explota al instante el programa en demanda exacta por pieza, la netea contra el **stock disponible en el supermercado Kanban**, marca cuellos de botella y genera el **checklist priorizado de kitting por carrito**.
 
-Ejecutar **explosiones de demanda de BOM** multinivel, **cálculos de buffers Kanban**, **emparejamiento de capacidad de carritos** y **consumo retroactivo de merma** desde cero requiere cálculos complejos de cadena de suministro. Sin embargo, **no necesita entender las fórmulas subyacentes ni construir ni una sola regla de hoja de cálculo usted mismo.**
+### Paso 4: Registra la producción real y la merma para actualizar el inventario de mañana
 
-dentro del **Libro de Trabajo Excel de Control de Flujo de Materiales en Planta (.xlsx)** descargable, cada regla de emparejamiento de matriz dinámica, búsqueda cruzada entre pestañas y fórmula de actualización automática ya está preconstruida y bloqueada en su lugar:
-
-1. **Cero Arrastre de Fórmulas Requerido:** Nunca tendrá que hacer doble clic en la esquina de una celda para arrastrar fórmulas hacia abajo. Pegue sus propios números de pieza, lista de BOM y programa diario directamente en las tablas de entrada, y todo el panel se actualiza por sí solo.
-2. **Claridad de Decisión en 1 Minuto para Principiantes:** Incluso sin experiencia previa en análisis de datos o control de producción, puede pegar sus números y detectar sus principales cuellos de botella de material en **60 segundos**. En lugar de pasar la temporada pico arreglando celdas de `VLOOKUP` rotas, obtiene retroalimentación inmediata de decisión a nivel ejecutivo para que pueda enfocarse en operar su taller y enviar pedidos a tiempo.
-3. **Compra Única vs. Costosas Suscripciones Mensuales de Software:** Los módulos empresariales de ERP y MES cobran miles de dólares en suscripciones anuales recurrentes y tarifas de configuración. Esta plantilla Excel de pago convierte un flujo de trabajo de fábrica caótico en un archivo local estandarizado que compra una vez y reutiliza para siempre en su propia computadora.
-4. **100% de Privacidad de Datos Local y Garantía de Devolución del Dinero de 30 Días:** Mantenga sus estructuras de BOM propietarias, números de pieza de proveedores y capacidades de producción completamente fuera de línea en su disco duro local con cero exposición de seguridad en la nube. Cada descarga está protegida por una **garantía incondicional de devolución del dinero de 30 días**—si no simplifica su planificación diaria en planta, solicite un reembolso completo sin complicaciones.
-
-👉 **[Descargue el Libro de Trabajo Excel Completamente Automatizado de MRP en Planta y Planificación de Producción (.xlsx) — Garantía Sin Riesgo de 30 Días](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)**  
-*(¿Quiere previsualizar primero el flujo de trabajo? **[Pruebe Aquí el Sandbox Web Gratuito de MRP y Kanban en el Navegador](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)**)*
+Al terminar el turno, anota los ensambles buenos completados y las unidades rechazadas (scrap). El libro descuenta automáticamente los materiales consumidos y deja listo tu saldo inicial para el siguiente turno.
 
 ---
 
-## La Lógica de Negocio y la Metodología: Guía en Lenguaje Sencillo del Control en Planta y las Fugas Ocultas de Beneficio
+## Diseñado para el valor PyME: Control simple en Excel sin pagar software inflado
 
-La mayoría de los talleres pequeños y medianos pierden dinero en la planta no porque les falten pedidos, sino por **puntos ciegos operativos ocultos** en la forma en que los materiales se mueven desde la fabricación bruta hasta el ensamblaje final.
+Construir desde cero una **explosión multinivel de BOM**, un **neteo de inventario comprometido**, **validaciones de capacidad de carritos** y **backflush de merma** lleva semanas de modelado — y contratar un ERP empresarial obliga a los talleres pequeños a pagar miles de dólares al año por módulos complejos que nadie usa.
 
-A continuación se presenta un desglose en lenguaje sencillo de los cinco puntos ciegos de negocio fundamentales que causan entregas incumplidas y mano de obra desperdiciada, junto con los hechos financieros objetivos y cómo la lógica integrada de esta hoja de cálculo los corrige automáticamente:
+Con este libro **obtienes exactamente el control de planta que necesitas dentro de un archivo Excel familiar — sin escribir una sola fórmula ni pagar suscripciones recurrentes**:
 
-### 1. El Punto Ciego del "Kit 95% Completo" (Por Qué un Soporte de $2 Que Falta Detiene un Pedido de $5,000)
-- **La Realidad Objetiva:** El ensamblaje de manufactura es todo o nada. Si un bastidor soldado requiere 15 piezas metálicas diferentes y 14 de ellas ya están en la estación de trabajo, su capacidad real de terminar ese producto es del **0%, no del 93%**. En la mayoría de los talleres, los gerentes programan los turnos mirando únicamente los pedidos de producto terminado, y descubren demasiado tarde que un solo buje o soporte pequeño está agotado.
-- **Cómo Lo Corrige la Lógica de Excel (Traducción de Demanda Basada en BOM):** Cuando escribe una cantidad de ensamblaje planificada en el programa, el libro de trabajo descompone automáticamente ese producto padre en cada pieza hija requerida. Señala el soporte de $2 que falta antes de que asigne un soldador al puesto, evitando que operadores pagados permanezcan inactivos alrededor de un trabajo imposible de construir.
+1. **Cero arrastre de fórmulas — Solo pega y decide:** Olvídate de arrastrar fórmulas `BUSCARV` por cientos de filas rezando para que nada se rompa. Pega tus códigos, tu BOM y tu programa de turno en las tablas de entrada y todo el tablero se recalcula solo.
+2. **Llega a la reunión de la mañana con claridad ejecutiva:** Incluso si es tu primera vez planificando producción, podrás identificar los cuellos de botella exactos del día en **menos de 60 segundos**, dando instrucciones precisas a soldadores, surtidores y operadores de procesos previos en lugar de suposiciones.
+3. **100 % sin conexión, sin macros y amigable con TI:** Desarrollado exclusivamente con **matrices dinámicas nativas de Excel 2021+ / Microsoft 365** y **cero macros VBA**. Tus listas de materiales, códigos y volúmenes permanecen completamente privados en tu computadora local, sin alertas de seguridad ni bloqueo en la nube.
+4. **¿Por qué este Acceso Anticipado es Gratis / Paga lo que quieras (`$0+`)? (Versión completa prevista: `$59`)**
+   Este libro se encuentra actualmente en su **etapa inicial de desarrollo** en [**Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README), y lo estamos **actualizando y perfeccionando continuamente** hacia un producto Excel completo y facilísimo de usar (precio previsto de la versión completa: **`$59` pago único** — pensado como una alternativa económica y de alto valor para que las PyMEs nunca paguen de más por software ERP complejo).
+   Abrimos el Acceso Anticipado en modalidad **Gratis / Paga lo que quieras (`$0+`)** porque queremos que jefes de taller y planificadores reales lo **prueben desde temprano, obtengan valor inmediato sin riesgo y nos digan qué mejorar a continuación**. Descárgalo hoy por `$0` — o aporta lo que consideres justo para apoyar el desarrollo continuo — y comparte tus sugerencias de flujo de trabajo.
 
-### 2. La Ilusión del "En Stock en el Papel" (Doble Conteo de las Mismas Piezas entre Múltiples Turnos)
-- **La Realidad Objetiva:** Una hoja de cálculo de inventario estándar solo le indica el número total de piezas dentro de la planta. Suponga que su hoja dice que tiene `100 placas base cortadas láser` en stock. El Trabajo A del turno de mañana necesita `60 placas`, y el Trabajo B del turno de tarde necesita `60 placas`. Una hoja de cálculo básica le dice que ambos trabajos tienen suficientes piezas (`60 <= 100`), así que libera ambos al piso de planta—haciendo que el turno de tarde se quede sin material a mitad del proceso.
-- **Cómo Lo Corrige la Lógica de Excel (Compensación de Inventario Comprometido):** La plantilla resta automáticamente de su saldo físico en estantería las piezas ya prometidas a turnos anteriores o cargadas en carritos activos. Usted ve su **inventario verdadero restante disponible**, eliminando la doble reserva entre turnos y estaciones de trabajo.
+👉 [**Descargar Acceso Anticipado del Libro Excel de MRP en Planta y Planificación (`.xlsx`) — Gratis / Paga lo que quieras (`$0+`, versión completa prevista: `$59`)**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
 
-### 3. Tratar las Máquinas Aguas Arriba como un Cajero Automático Instantáneo (Cambios de Utillaje de Emergencia y Horas de Máquina Perdidas)
-- **La Realidad Objetiva:** Las máquinas aguas arriba como cortadoras láser, prensas punzonadoras CNC y plegadoras requieren tiempo de configuración, cambios de herramental y anidado de chapa. Cuando un supervisor de soldadura descubre un contenedor de piezas vacío a mitad del turno y exige una corrida de emergencia de 10 soportes, el operador de la plegadora tiene que desarmar una configuración de producción activa. En toda la industria, las configuraciones de emergencia no planificadas reducen la capacidad total de máquina en un **15% a 30%**.
-- **Cómo Lo Corrige la Lógica de Excel (Reabastecimiento Kanban Basado en Umbrales):** La hoja de cálculo compara la demanda del próximo turno contra sus niveles mínimos de stock de seguridad y clasifica automáticamente la urgencia de reabastecimiento (`Critical`, `Warning`, `Normal`) por tipo de máquina aguas arriba. Los operadores aguas arriba reciben una lista de lotes limpia y priorizada horas antes de que los contenedores lleguen realmente a cero.
-
-### 4. Convertir las Celdas de Soldadura en Bahías de Almacenamiento Desordenadas (Costos Ocultos de Mano de Obra en Búsqueda de Piezas)
-- **La Realidad Objetiva:** Cuando los manejadores de almacén empujan kits parciales o palés desorganizados al piso de planta solo para "poner los materiales en movimiento", las celdas de soldadura de alto valor se convierten en carriles de almacenamiento congestionados. Los soldadores calificados terminan gastando **30 a 45 minutos por turno** caminando por la planta buscando piezas faltantes o apartando ensamblajes a medio terminar.
-- **Cómo Lo Corrige la Lógica de Excel (Preparación de Kits de Carritos con Control de Acceso):** La plantilla vincula las listas de picking directamente a los carritos de entrega físicos y a los límites de los contenedores. Un carrito se marca automáticamente como `Blocked` o `Partly Kitted` hasta que cada pieza requerida esté disponible en cantidades completas de empaque, garantizando que solo kits 100% listos para construir lleguen a la línea de producción.
-
-### 5. Merma Invisible que Corrompe Silenciosamente el Programa de Mañana (Deriva Contable-Física del Inventario)
-- **La Realidad Objetiva:** Toda fábrica produce ocasionalmente merma, piezas combadas o rechazos de configuración. Cuando un soldador desecha 4 soportes y toma silenciosamente 4 piezas adicionales del contenedor Kanban sin registrarlas, su hoja de cálculo queda inexacta en 4 unidades. En un solo mes, la merma no registrada crea un masivo "inventario fantasma"—su computadora dice que tiene piezas en la estantería cuando el contenedor está completamente vacío.
-- **Cómo Lo Corrige la Lógica de Excel (Consumo Retroactivo Automatizado de Producción y Merma):** Al final de cada turno, usted ingresa tanto las unidades buenas completadas como las piezas desechadas en el registro. El libro de trabajo deduce automáticamente el uso teórico de BOM *más* la cantidad exacta de merma de su inventario en vivo, manteniendo sus números digitales anclados a la realidad física sin recuentos manuales diarios.
+*(¿Prefieres probarlo primero en línea? [**Abre aquí el entorno web interactivo gratuito**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/))*
 
 ---
 
-## Comparación: Hojas de Cálculo Manuales Ad-Hoc vs. Sistema Excel de MRP en Planta Automatizado
+## Lógica de Negocio en Lenguaje Claro: 5 Fugas Ocultas de Rentabilidad que este Libro Elimina
 
-| Dimensión Operativa | Hojas de Inventario Manuales (Fórmulas Rotas y Suposiciones) | Este Sistema Excel de MRP y Preparación de Kits Automatizado (Lógica Dinámica Preconstruida) |
-| :--- | :--- | :--- |
-| **Configuración y Mantenimiento de Fórmulas** | **Horas de Depuración Manual de `VLOOKUP`:** Insertar filas nuevas o números de pieza rompe las referencias de celda, lo que exige arrastrar fórmulas constantemente y hacer correcciones manuales. | **Pegar y Funcionar Sin Mantenimiento:** Construido con fórmulas nativas de matriz dinámica de Excel que se expanden y recalculan automáticamente en el momento en que pega sus datos. |
-| **Detección de Faltantes de Componentes** | **Paradas de Línea a Mitad de Turno:** Las órdenes de trabajo parecen listas a nivel de ensamblaje superior, y las piezas hijas faltantes solo las descubren los operadores durante la configuración del utillaje. | **Explosión y Compensación de BOM Antes del Turno:** Los programas de turno se desglosan automáticamente en requisitos individuales de piezas, exponiendo los déficits exactos de piezas antes de que el trabajo llegue al piso de planta. |
-| **Seguimiento de Ubicación del Trabajo en Proceso (WIP)** | **Ceguera de Stock de una Sola Columna:** Las piezas parecen disponibles en el inventario total de la planta, mientras los manejadores de material pierden tiempo buscando entre racks, pasillos y puestos. | **Visibilidad de Ubicación Física Multietapa:** Separa claramente el stock retenido en **supermercados Kanban**, cargado en **carritos de entrega** o preparado en **estaciones de soldadura**. |
-| **Programación de Fabricación Aguas Arriba** | **Urgencias Verbales y Bombeo de Incendios:** Las celdas de corte láser, plegado de chapa y mecanizado CNC son interrumpidas por notas urgentes en papel y solicitudes presenciales. | **Señales Automatizadas de Reabastecimiento por Extracción:** Los algoritmos de faltantes categorizan las prioridades de reorden (`Normal`, `Warning`, `Critical`) y agrupan las tareas por centro de trabajo aguas arriba. |
-| **Preparación de Kits junto a la Línea y Despacho de Carritos** | **Kits Parciales y Congestión en Planta:** Los carritos llegan a las estaciones con componentes faltantes, causando acumulaciones de WIP y tiempo de cambio de utillaje desperdiciado. | **Compuerta Estricta de Preparación de Kits:** Los manifiestos de picking aplican las cantidades de empaque estándar (SPQ) y marcan los kits del carrito como `Ready`, `Partly Kitted` o `Blocked` antes del despacho. |
-| **Precisión de Merma e Inventario** | **Deriva de Inventario Fantasma:** Los saldos de stock se desincronizan de los contenedores físicos en cuestión de días debido a merma de soldadura no registrada, reprocesos y sustituciones en planta. | **Consumo Retroactivo Automatizado por Turno:** Los registros de finalización de turno y de merma alimentan directamente el motor de consumo, actualizando los saldos netos del supermercado en tiempo real. |
-| **Costo y Seguridad de Datos** | **Alto Costo Oculto de Mano de Obra o SaaS Costoso:** O desperdicia más de 10 horas por semana arreglando hojas manuales o paga miles al año por puestos de ERP/MES en la nube. | **Compra Única y 100% de Privacidad Local:** Pague una vez y reutilice para siempre en su escritorio local con una **garantía de devolución del dinero de 30 días** y cero exposición de datos en la nube. |
+La mayoría de los talleres pequeños y medianos no pierden margen por falta de pedidos, sino por **cinco puntos ciegos silenciosos** entre la fabricación previa y el ensamble final. Aquí tienes la lógica operativa real detrás de lo que esta plantilla protege:
 
----
+### 1. La trampa del «Kit completo al 95 %» (Por qué un soporte de `$2` detiene un pedido de `$5,000`)
 
-## Para Quién Es Esto: Roles de Manufactura, Escenarios de Búsqueda y Casos de Uso de Talleres de Trabajo
+* **La realidad:** El ensamble es todo o nada. Si un bastidor soldado requiere 15 piezas y hay 14 en la cabina, tu capacidad real de fabricarlo es **0 %, no 93 %**. Programar turnos mirando solo el producto terminado casi garantiza descubrir una pieza faltante cuando el soldador ya está asignado al trabajo.
+* **Cómo lo resuelve el libro (Explosión de demanda guiada por BOM):** Ingresa la cantidad planificada del ensamble y el motor la descompone automáticamente en cada componente requerido, alertando los faltantes *antes* de asignar mano de obra.
 
-### Mapeo de Rol a Flujo de Trabajo (Encuentre Su Caso de Uso Exacto)
+### 2. La ilusión del «En stock en papel» (Comprometer las mismas piezas en dos turnos)
 
-- **Propietarios de Pequeñas Fábricas, Gerentes de Talleres de Trabajo y Planificadores Primerizos** que buscan una **plantilla Excel fácil de usar de inventario y seguimiento de producción de manufactura**: Deje de depender de pizarras blancas y de la memoria. Pegue sus pedidos y deje que la hoja de cálculo preconstruida le diga exactamente qué fabricar y preparar en kits hoy.
-- **Planificadores de Producción, Programadores Maestros y Despachadores de Planta** que buscan una **plantilla Excel de programación de producción diaria y rastreador de capacidad por turno**: Equilibre los objetivos diarios de ensamblaje entre celdas de soldadura robotizadas y puestos manuales TIG/MIG mientras verifica la disponibilidad del 100% de los componentes antes de liberar órdenes de trabajo.
-- **Planificadores de Material, Controladores de Inventario y Compradores** que necesitan una **plantilla Excel ligera de MRP y calculadora de explosión de BOM multinivel**: Traduzca los programas de ensamblajes padre en demanda exacta de piezas hijas, rastree la cobertura de stock de seguridad y genere prioridades claras de reabastecimiento aguas arriba en segundos.
-- **Supervisores de Almacén, Ingenieros Lean y Equipos de Logística Interna (Milk-Run)** que buscan una **hoja de cálculo de inventario Kanban y lista de verificación de preparación de carritos junto a la línea**: Estandarice las ubicaciones de contenedores del supermercado, los tamaños de empaque de contenedores y los estados de carga de carritos para que los manejadores de material entreguen kits completos en el punto de uso.
-- **Jefes de Soldadura, Líderes de Fabricación y Supervisores de Turno** que requieren una **hoja de seguimiento de trabajo en proceso (WIP) y panel de faltantes en planta**: Verifique la preparación de kits de estación en 1 minuto durante los relevos de turno y registre la producción real más la merma sin tocar fórmulas complejas.
-- **Ingenieros Industriales y Analistas de Operaciones de Manufactura** que buscan un **libro de trabajo de control de producción personalizable con matrices dinámicas de Microsoft 365**: Despliegue un sistema de decisión local, transparente y sin macros (`no VBA`) que cierre la brecha entre las exportaciones semanales del ERP y la ejecución diaria en planta.
+* **La realidad:** Una hoja de inventario básica solo muestra el total dentro del edificio. Si tienes `100 placas base` en estantería, el Turno Mañana necesita `60` y el Turno Tarde necesita `60`, una planilla simple te dirá que ambos tienen suficiente (`60 <= 100`) — hasta que el turno de la tarde se quede sin material a mitad de jornada.
+* **Cómo lo resuelve el libro (Neteo de inventario comprometido):** El modelo resta del saldo físico todo el material ya asignado a turnos previos o cargado en carritos activos, mostrando tu **inventario neto disponible real** para no duplicar promesas.
 
-### Escenarios Comunes de Fábrica en los Que Esta Plantilla Ahorra Horas Cada Semana
+### 3. Tratar las máquinas previas como un cajero instantáneo (Pérdida de capacidad por cambios urgentes)
 
-1. **Está Cansado del Exceso de Software ERP/MRP:** Su empresa o no puede justificar una implementación de ERP/MES de más de $20,000, o su ERP existente es demasiado rígido para manejar cambios de programa de soldadura turno a turno y la preparación de kits de carritos en la planta.
-2. **Sus Pedidos de Temporada Alta Crecen Más Rápido que Su Hoja de Cálculo:** El volumen de pedidos va en aumento, y verificar manualmente 50 ensamblajes contra 500 piezas individuales cortadas láser, dobladas y mecanizadas está causando errores humanos costosos.
-3. **Necesita una Herramienta Sin Conexión y Sin Macros que TI No Bloquee:** Debido a que el libro de trabajo usa **funciones nativas de matriz dinámica de Excel 2021+ / Microsoft 365** con cero macros VBA, se abre sin problemas en computadoras corporativas estándar sin ventanas emergentes de seguridad ni requisitos de inicio de sesión en la nube.
+* **La realidad:** Las cortadoras láser, punzonadoras CNC y prensas dobladoras requieren tiempo de preparación, cambio de herramental y anidado de chapa. Cuando un supervisor descubre un contenedor vacío a mitad de turno y pide una corrida urgente de 10 soportes, desmontar un montaje activo puede destruir entre un **15 % y 30 % de la capacidad diaria de máquina**.
+* **Cómo lo resuelve el libro (Señales Pull Kanban por umbral):** La plantilla compara la demanda próxima frente a tu stock de seguridad y clasifica la urgencia (`Critical`, `Warning`, `Normal`) agrupada por máquina previa — entregando listas limpias de lotes horas antes de que el contenedor llegue a cero.
+
+### 4. Convertir las cabinas de soldadura en pasillos congestionados (Costos ocultos de búsqueda)
+
+* **La realidad:** Empujar kits incompletos a la línea solo para «mover material» convierte las estaciones de mayor valor en áreas de almacenamiento desordenadas. Soldadores calificados terminan perdiendo **30 a 45 minutos por turno** buscando piezas faltantes o moviendo marcos a medio armar.
+* **Cómo lo resuelve el libro (Compuerta de completitud y capacidad de carrito):** Las listas de picking se vinculan a carritos físicos y límites de contenedores. Un carrito aparece como `Blocked` o `Partly Kitted` hasta que todas las piezas estén completas en sus empaques estándar.
+
+### 5. La merma sin registrar que crea «inventario fantasma»
+
+* **La realidad:** Todo taller genera rechazos ocasionales o merma de arranque. Cuando un operador desecha 4 soportes y toma 4 reemplazos del rack Kanban sin anotarlo, tu inventario en libros se desfasó en 4 unidades. En pocas semanas, tu Excel afirma que hay stock mientras el contenedor físico está vacío.
+* **Cómo lo resuelve el libro (Descuento automático de merma por turno):** Al registrar tanto ensambles buenos como scrap al final del turno, el archivo descuenta el consumo teórico BOM *más* el scrap del stock en vivo — manteniendo los números digitales pegados a la realidad física.
 
 ---
 
-## Industrias de Manufactura Objetivo y Alcance del Sistema
+## Comparativa: Hojas Manuales vs. ERPs Inflados vs. Este Sistema MRP en Excel para PyMEs
 
-### Entornos de Manufactura Ideales
-Esta plantilla está diseñada específicamente para la **manufactura discreta de Alta Mezcla, Bajo Volumen (HMLV)**, la fabricación de metal a medida y los talleres de ensamblaje por lotes, incluyendo:
-- **Talleres de Trabajo de Soldadura y Fabricación de Metal** (Celdas de Soldadura MIG, TIG, por Puntos y Robotizadas)
-- **Talleres de Fabricación de Chapa Metálica** (Corte Láser, Punzonado con Torreta, Plegado con Prensa Plegadora CNC)
-- **Plantas de Subensamblaje de Maquinaria Pesada, Agrícola y de Construcción**
-- **Proveedores Automotrices Tier-2 / Tier-3 de Estampado, Bastidores y Soportes Estructurales**
-- **Fabricantes de Carcasas Industriales, Racks, Remolques y Acero Estructural a Medida**
-
-### Alcance del Sistema y Límites Operativos
-Para mantener el libro de trabajo rápido, transparente e inmediatamente utilizable por cualquiera desde el primer día, está **intencionalmente enfocado**:
-- **Lo Que Es:** Un libro de trabajo de ejecución táctica listo para usar que conecta los programas de turnos diarios, los cálculos de piezas de BOM multinivel, los saldos de contenedores Kanban, las listas de preparación de kits de carritos y el consumo retroactivo por turno dentro de Microsoft Excel.
-- **Lo Que No Es:** No es un libro mayor contable, ni un reemplazo completo de ERP empresarial (como SAP o NetSuite), ni un controlador automatizado de robots PLC/AGV, ni una plataforma SCADA de sensores de máquina en tiempo real.
+| Área operativa | Hojas de cálculo manuales | Suscripciones ERP / MES pesadas | Este sistema Excel MRP PyME (Acceso Anticipado) |
+| :--- | :--- | :--- | :--- |
+| **Configuración y mantenimiento** | **Horas reparando `BUSCARV`:** Agregar filas rompe referencias y exige arrastrar fórmulas todo el tiempo. | **Meses de implementación:** Requiere consultores, capacitación rígida y pantallas complejas que el equipo rechaza. | **Pegar y usar sin mantenimiento:** Matrices dinámicas nativas de Microsoft 365 / Excel 2021+ que se expanden solas. |
+| **Detección de faltantes** | **Paros a mitad de turno:** Las piezas faltantes se descubren cuando el soldador ya está armando el utillaje. | **Menús sobrecargados:** Escondido entre múltiples módulos pagos y pantallas web lentas. | **Explosión BOM antes del turno:** El programa se descompone en demanda por pieza antes de liberar trabajo a planta. |
+| **Visibilidad de WIP** | **Ceguera de una sola columna:** El stock figura como un total mientras el personal busca por pasillos. | **Exige escáneres y extras:** Hardware adicional y licencias por usuario solo para rastrear contenedores. | **Rastreo físico multietapa:** Separa claramente el stock en **supermercados Kanban**, **carritos** y **estaciones**. |
+| **Prioridad de fabricación previa** | **Urgencias verbales:** Láser, doblado y CNC sufren interrupciones constantes por notas de último minuto. | **Reglas rígidas:** Difícil de adaptar en talleres pequeños con cambios diarios rápidos. | **Reposición Pull automatizada:** Prioriza listas (`Normal`, `Warning`, `Critical`) agrupadas por centro de trabajo previo. |
+| **Merma y exactitud de stock** | **Inventario fantasma:** El scrap sin registrar descuadra el saldo en cuestión de días. | **Alta carga administrativa:** Capturas lentas de muchos pasos desmotivan el registro en planta. | **Backflush en 60 segundos:** Los registros de producción buena y merma actualizan el saldo neto al instante. |
+| **Costo, valor y privacidad** | **Alto costo oculto de tiempo:** 10+ horas/semana arreglando hojas y riesgo de retrasos de entrega. | **Suscripciones costosas e infladas:** Miles de dólares al año por funciones que una PyME nunca usa. | **Relación valor-precio imbatible:** **Gratis / PWYW (`$0+`) en Acceso Anticipado** (versión completa prevista **`$59` pago único**) — 100 % offline, sin suscripciones. |
 
 ---
 
-## Sobre la Arquitectura y Theseus Workshop
+## ¿Para quién está construida esta plantilla?
 
-La mayoría de las hojas de cálculo de fábrica fallan porque se construyen como cementerios de datos estáticos donde los usuarios dedican más tiempo a reparar celdas dañadas que a tomar decisiones operativas.
+### Flujos prácticos según tu rol
 
-Este proyecto es desarrollado por **[Theseus Workshop](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)** bajo una estricta filosofía de ingeniería: **"Utilidad pura. Cero relleno."** Cada plantilla está diseñada como un sistema de soporte a decisiones autosuficiente y de baja sobrecarga, regido por una pregunta práctica:
+* **Dueños de talleres pequeños, gerentes de planta y planificadores principiantes:** Sustituye pizarras, notas adhesivas e intuición por una **plantilla Excel de inventario y producción** sencilla y económica que te dice exactamente qué fabricar y surtir hoy.
+* **Planificadores de producción, programadores y despachadores:** Usa una **plantilla de programación diaria por turnos** para balancear metas entre celdas robóticas y cabinas manuales MIG/TIG verificando el 100 % de disponibilidad de piezas antes de liberar órdenes.
+* **Planificadores de materiales, controladores de inventario y compradores:** Ejecuta una **plantilla MRP ligera y calculadora de explosión BOM** para convertir planes de ensamble en demanda exacta por componente y prioridades de reposición en segundos.
+* **Supervisores de almacén, ingenieros Lean y equipos de logística interna (Milk-Run):** Estandariza **ubicaciones Kanban**, empaques estándar (SNP) y **checklists de kitting por carrito** para entregar kits completos al punto de uso.
+* **Jefes de soldadura y supervisores de turno:** Verifica la disponibilidad de estaciones en 60 segundos en el cambio de turno y registra la salida real más la merma sin tocar una sola fórmula.
+* **Analistas de operaciones e ingenieros industriales:** Implementa un **libro de matrices dinámicas de Microsoft 365 sin macros (`no VBA`)**, transparente y local, que conecta los reportes semanales de ERP con la ejecución diaria en piso.
 
-> *"¿Qué números operativos exactos deben conectarse ahora mismo para que un propietario de negocio o un planificador pueda pegar sus datos y tomar la decisión correcta de programación, compra o precios en menos de 60 segundos?"*
+### Entornos de manufactura ideales
 
-Al vincular **Planes de Producción por Turno → Demanda de BOM Multinivel → Inventario del Supermercado Kanban → Logística de Preparación de Carritos → Consumo Retroactivo de Producción Real y Merma** en un único bucle de cálculo automatizado, este kit de herramientas brinda a su taller visibilidad de nivel empresarial dentro de un archivo familiar de Excel que le pertenece para siempre.
+Diseñado a medida para **manufactura discreta de alta mezcla y bajo volumen (HMLV)** y talleres PyME de fabricación por lotes:
 
-### Explore Más Kits de Herramientas de Decisiones de Negocio Listos para Usar y Plantillas Excel
+* **Talleres de soldadura y fabricación metálica** (celdas MIG, TIG, soldadura por puntos y robótica)
+* **Talleres de chapa metálica** (corte láser, punzonado, doblado en prensa CNC)
+* **Plantas de subensambles para maquinaria pesada, agrícola y de construcción**
+* **Proveedores automotrices Tier-2 / Tier-3** de estampado, bastidores y soportes estructurales
+* **Fabricantes de gabinetes industriales, racks, remolques y estructuras metálicas**
 
-¿Busca más modelos de Microsoft Excel automatizados y sin VBA para manufactura, estimación de costos, control de flujo de caja y gestión de operaciones?
+### Límites intencionales del alcance
 
-- 🛒 **[Obtenga Esta Plantilla Excel de Control de Flujo de Materiales en Planta y MRP (.xlsx) en Gumroad (Garantía de Devolución de 30 Días)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)**
-- 🌐 **[Visite la Tienda Oficial de Theseus Workshop (theseusworkshop.com) para Explorar Todos los Kits de Herramientas Excel de Decisiones de Negocio, Estimadores de Costos y Paneles Financieros](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)**
-- 🖥️ **[Pruebe la Demostración Web Interactiva Gratuita del Sistema de Control de Flujo de Materiales en Planta](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)**
+Para mantenerse rápido, simple, económico y utilizable desde el primer día sin sobrecarga de software, este libro tiene un enfoque deliberado:
 
+* **Qué es:** Un libro táctico de ejecución en planta listo para usar que conecta programas de turno, explosión BOM, saldos Kanban, kitting en carritos y descuento de merma dentro de Microsoft Excel.
+* **Qué no es:** No es una contabilidad general, ni un ERP corporativo completo (como SAP o NetSuite), ni un controlador PLC/AGV de robots, ni una plataforma SCADA de sensores en tiempo real.
+
+---
+
+## Acerca de Theseus Workshop y nuestras herramientas económicas de decisión para PyMEs
+
+La mayoría de las pequeñas y medianas empresas terminan pagando demasiado por software complicado lleno de funciones que nunca usan, o pierden horas peleando con hojas de cálculo rotas.
+
+[**Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README) crea herramientas de decisión en Excel ligeras y accesibles bajo una regla práctica: **«Utilidad pura. Cero relleno.»** Cada libro está diseñado bajo un único estándar:
+
+> *«Conectar exactamente los números operativos que importan para que cualquier dueño de PyME o profesional pueda pegar sus datos y tomar una decisión segura de programación, costos, precios o personal en menos de 60 segundos — sin pagar por software empresarial inflado.»*
+
+### ¿Listo para obtener el Acceso Anticipado o explorar más herramientas PyME?
+
+* 🎁 [**Descargar Acceso Anticipado de esta Plantilla Excel de MRP en Planta y Kanban (`.xlsx`) — Gratis / Paga lo que quieras (`$0+`, versión completa prevista: `$59`)**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README)
+* 🖥️ [**Probar primero el entorno web interactivo gratuito**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/)
+* 💬 [**Enviar comentarios de prueba temprana e ideas para guiar próximas actualizaciones**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* 🧰 [**Visitar la tienda completa de Theseus Workshop (theseusworkshop.com) — Herramientas Excel simples y económicas para manufactura, costos, operaciones y finanzas**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README)
+
+---
 
 ## Detalles Técnicos
 
 <details>
-<summary>Para revisores técnicos, practicantes de Excel y colaboradores de manufactura</summary>
+<summary>Para revisores técnicos, profesionales de Excel y colaboradores de manufactura</summary>
 
 <details>
-<summary><strong>Arquitectura del Libro de Trabajo</strong></summary>
+<summary><strong>Arquitectura del libro</strong></summary>
 
-El libro de trabajo propuesto contiene cuatro módulos funcionales y diez hojas de cálculo. Cada hoja tiene una responsabilidad definida, separando configuración, datos maestros, planificación, cálculos, ejecución logística, retroalimentación y monitoreo.
+El libro propone cuatro módulos funcionales y diez hojas de cálculo. Cada hoja cumple una responsabilidad específica separando configuración, datos maestros, planificación, motor de cálculo, ejecución logística, retroalimentación y monitoreo.
 
-| Módulo | Hoja de Cálculo | Responsabilidad |
+| Módulo | Hoja de cálculo | Responsabilidad |
 |---|---|---|
 | Sistema y Datos Maestros | `01_SYS` | Parámetros operativos centrales, umbrales, diccionarios de validación y ajustes compartidos |
-| Sistema y Datos Maestros | `02_MST_Part` | Datos maestros de piezas individuales, fuente de fabricación, ubicación en supermercado, embalaje y parámetros de stock |
-| Sistema y Datos Maestros | `03_MST_BOM` | Relaciones ensamblaje de soldadura-pieza y consumo estándar de componentes |
-| Sistema y Datos Maestros | `04_MST_Station` | Definiciones de estaciones robotizadas/manuales y asignaciones de carritos |
-| Planificación y Motor | `05_PLN_Shift` | Programa de producción a nivel de turno |
-| Planificación y Motor | `06_ENG_Demand` | Explosión de BOM y demanda de material a nivel de componente |
-| Ejecución y Logística | `07_INV_Super` | Inventario del supermercado, consumo, faltantes y reabastecimiento |
-| Ejecución y Logística | `08_LOG_Trolley` | Carga de carritos, despacho, entrega y preparación de kits |
-| Retroalimentación y Control | `09_ACT_Report` | Producción real, merma e informes de producción |
-| Retroalimentación y Control | `10_DSH_Board` | Cumplimiento de producción, preparación de estaciones, exposición a faltantes y monitoreo logístico |
+| Sistema y Datos Maestros | `02_MST_Part` | Maestro de piezas individuales, origen de fabricación, ubicación en supermercado, empaque y parámetros de stock |
+| Sistema y Datos Maestros | `03_MST_BOM` | Relación entre ensambles soldados y componentes, con consumo estándar |
+| Sistema y Datos Maestros | `04_MST_Station` | Definición de estaciones robóticas/manuales y asignación de carritos |
+| Planificación y Motor | `05_PLN_Shift` | Programa de producción por turno |
+| Planificación y Motor | `06_ENG_Demand` | Explosión de BOM y demanda de material a nivel componente |
+| Ejecución y Logística | `07_INV_Super` | Inventario en supermercado, consumo, faltantes y reposición |
+| Ejecución y Logística | `08_LOG_Trolley` | Carga de carritos, despacho, entrega y verificación de completitud de kit |
+| Retroalimentación y Control | `09_ACT_Report` | Producción real, merma (scrap) y reportes de turno |
+| Retroalimentación y Control | `10_DSH_Board` | Cumplimiento de producción, disponibilidad de estaciones, exposición a faltantes y monitoreo logístico |
 
 <details>
-<summary><strong>Flujo de Datos de Extremo a Extremo</strong></summary>
+<summary><strong>Flujo de datos de extremo a extremo</strong></summary>
 
 ```text
-01_SYS: Parameters and Thresholds
+01_SYS: Parámetros y Umbrales
                   |
                   v
 02_MST_Part ---- 03_MST_BOM ---- 04_MST_Station
@@ -215,69 +224,65 @@ El libro de trabajo propuesto contiene cuatro módulos funcionales y diez hojas 
      07_INV_Super   08_LOG_Trolley
             |            |
             v            v
-     Upstream Supply   Welding Stations
+  Procesos Previos  Estaciones de Soldadura
                          |
                          v
                   09_ACT_Report
                          |
                          v
-                  Inventory Recalculation
+              Recálculo de Inventario
                          |
                          v
                   10_DSH_Board
 ```
 
-El diagrama representa el flujo de control previsto. La conciliación real del inventario depende de las fórmulas implementadas, los registros de transacciones mantenidos por los operadores y la validación de los datos de origen.
+El diagrama representa el flujo de control previsto. La conciliación real de inventario depende de las fórmulas implementadas, los registros mantenidos por los operadores y la validación de los datos origen.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Principios de Diseño Fundamentales</strong></summary>
+<summary><strong>Principios clave de diseño</strong></summary>
 
 <details>
 <summary><strong>1. Separar entradas, cálculos y salidas</strong></summary>
 
-Los datos maestros y las entradas operativas se mantienen en hojas de cálculo designadas. Las hojas de cálculo derivan los requisitos de material y los estados de control. Las hojas de monitoreo presentan el panorama operativo resultante.
+Los datos maestros y registros operativos se mantienen en hojas designadas. Las hojas de cálculo derivan requerimientos y estados de control. El tablero presenta la vista operativa consolidada.
 
-Esta separación facilita identificar si un problema se origina en los datos de origen, en un cálculo o en un proceso de ejecución física.
+Esta separación facilita detectar si un problema se origina en datos maestros, en una fórmula o en la ejecución física en planta.
 
 </details>
 
 <details>
-<summary><strong>2. Usar Tablas de Excel para registros expansibles</strong></summary>
+<summary><strong>2. Usar Tablas de Excel para registros en crecimiento</strong></summary>
 
-Las listas de transacciones operativas deben usar Tablas de Excel (`ListObject`) con nombres de tabla estables como `tbl_Part`, `tbl_BOM`, `tbl_ShiftPlan`, `tbl_Inventory` y `tbl_ProductionReport`.
+Las listas transaccionales deben usar Tablas de Excel (`ListObject`) con nombres estables como `tbl_Part`, `tbl_BOM`, `tbl_ShiftPlan`, `tbl_Inventory` y `tbl_ProductionReport`.
 
-Las referencias estructuradas son preferibles para la agregación a nivel de fila porque se expanden con la tabla. Los nombres anteriores son convenciones de implementación recomendadas; la especificación no establece que un libro de trabajo terminado ya contenga estos nombres de tabla exactos.
+Las referencias estructuradas son preferibles para agregaciones porque se expanden automáticamente con la tabla.
 
 </details>
 
 <details>
 <summary><strong>3. Usar matrices dinámicas para listas generadas</strong></summary>
 
-Las funciones de Microsoft 365 como `FILTER`, `UNIQUE`, `SORT` y `XLOOKUP` pueden generar y transformar listas sin copiar manualmente fórmulas en cada fila.
+Funciones de Microsoft 365 como `FILTER`, `UNIQUE`, `SORT` y `XLOOKUP` generan y transforman listas sin necesidad de copiar fórmulas manualmente en cada fila.
 
-Las fórmulas de matriz dinámica deben ubicarse donde sus rangos de derrame permanezcan despejados. Las funciones de agregación escalar como `SUMIFS` y `COUNTIFS` deben usar referencias estructuradas cuando corresponda.
-
-</details>
-
-<details>
-<summary><strong>4. Centralizar los parámetros operativos</strong></summary>
-
-Los umbrales, buffers y otras reglas de negocio deben mantenerse en la capa de configuración en lugar de duplicarse como constantes sin explicación por todo el libro de trabajo.
-
-El diseño suministrado asigna parámetros clave a `01_SYS!D4:D13`. Las fórmulas deben referenciar esos valores configurados de manera consistente, y los cambios de parámetros deben probarse contra los cálculos afectados.
+Las fórmulas de matriz dinámica deben ubicarse en áreas con rango de desbordamiento (spill) despejado.
 
 </details>
 
 <details>
-<summary><strong>5. Preferir excepciones explícitas a suposiciones silenciosas</strong></summary>
+<summary><strong>4. Centralizar parámetros operativos</strong></summary>
 
-Los registros de piezas faltantes, las relaciones BOM inválidas, los datos de ubicación incompletos y el material no disponible deben producir estados de excepción reconocibles.
+Los umbrales, márgenes de seguridad y reglas de negocio se mantienen en la capa de configuración (`01_SYS!D4:D13`) en lugar de duplicarse como constantes ocultas en fórmulas dispersas.
 
-Un registro faltante o inválido no debe interpretarse silenciosamente como disponibilidad confirmada. Un estado operativo debe distinguir un cero real de un valor que no puede calcularse de manera confiable.
+</details>
+
+<details>
+<summary><strong>5. Preferir excepciones explícitas sobre supuestos silenciosos</strong></summary>
+
+Códigos no registrados, relaciones BOM inválidas, ubicaciones incompletas y faltantes de material deben producir estados visibles de error o alerta, diferenciando siempre un cero real de un valor no calculable.
 
 </details>
 
@@ -289,66 +294,47 @@ Un registro faltante o inválido no debe interpretarse silenciosamente como disp
 <details>
 <summary><strong>Hoja `01_SYS` — Parámetros y Umbrales</strong></summary>
 
-Esta hoja de cálculo define la configuración compartida utilizada por los cálculos posteriores.
-
-| Celda | Parámetro | Predeterminado en la especificación | Propósito operativo |
+| Celda | Parámetro | Valor por defecto | Propósito operativo |
 |---|---|---:|---|
-| `D4` | `CFG_CURR_SYM` | `¥` | Símbolo de presentación de moneda |
-| `D5` | `CFG_QTY_UNIT` | `PCS` | Unidad base de cantidad de material |
-| `D6` | `CFG_SHIFTS_PER_DAY` | `2` | Número de turnos programados por día |
+| `D4` | `CFG_CURR_SYM` | `¥` | Símbolo de moneda para visualización |
+| `D5` | `CFG_QTY_UNIT` | `PCS` | Unidad base de cantidad |
+| `D6` | `CFG_SHIFTS_PER_DAY` | `2` | Turnos programados por día |
 | `D7` | `CFG_SHIFT_HOURS` | `8.0` | Horas estándar por turno |
-| `D8` | `CFG_SAFE_BUFFER_PCT` | `0.15` | Buffer general de stock de seguridad |
-| `D9` | `CFG_REPL_EMERG_DAYS` | `0.50` | Umbral de reabastecimiento de emergencia |
-| `D10` | `CFG_KIT_FULL_PCT` | `1.00` | Umbral de kit completamente listo |
-| `D11` | `CFG_KIT_WARN_PCT` | `0.80` | Umbral de advertencia de preparación parcial |
-| `D12` | `CFG_TROLLEY_MAX_SNP` | `12` | Máximo de cajas de embalaje estándar por carrito |
+| `D8` | `CFG_SAFE_BUFFER_PCT` | `0.15` | Margen general de stock de seguridad |
+| `D9` | `CFG_REPL_EMERG_DAYS` | `0.50` | Umbral de reposición de emergencia |
+| `D10` | `CFG_KIT_FULL_PCT` | `1.00` | Umbral de kit completo |
+| `D11` | `CFG_KIT_WARN_PCT` | `0.80` | Umbral de advertencia parcial |
+| `D12` | `CFG_TROLLEY_MAX_SNP` | `12` | Máximo de cajas estándar por carrito |
 | `D13` | `CFG_SCRAP_TOLERANCE` | `0.02` | Tolerancia de tasa de merma |
 
-Estos son valores predeterminados de referencia de la especificación de implementación, no estándares universales de manufactura. Deben validarse contra el embalaje real, el consumo, los plazos de reabastecimiento y las prácticas del taller antes del uso operativo.
+Los valores son referencias iniciales de especificación y deben validarse según tiempos de reposición, empaques y prácticas reales de cada taller.
 
-Los diccionarios de validación especificados para esta hoja incluyen:
-
-- Fuentes de fabricación: Láser, Plegado y Mecanizado.
-- Tipos de estación: Robot y Manual.
-- Estados de reabastecimiento: Normal, Replenish y Urgent.
-- Estados de carrito: Loading, In-Transit y Delivered.
-
-La especificación también define salidas de visualización y validación de parámetros en las columnas F y G.
-
-**Fórmula ilustrativa de matriz dinámica — etiquetas de visualización de parámetros**
+**Fórmula de matriz dinámica ilustrativa (sintaxis estándar en inglés de Excel)**
 
 ```excel
 =C4:C13 & " : " & D4:D13 & " (" & E4:E13 & ")"
 ```
 
-Ingrese la fórmula en `F4` en una hoja compatible con Microsoft 365 con el área de derrame prevista despejada.
-
-**Nota de implementación:** La fórmula de validación de muestra de la especificación fuente usa expresiones de matriz con `AND` y `ROW`. Esas expresiones deben revisarse para un comportamiento compatible con matrices antes del despliegue. Una fórmula que devuelve un estado de validación incorrecto no es un control adecuado solo por ser dinámica.
-
 </details>
 
 <details>
-<summary><strong>Hoja `02_MST_Part` — Datos Maestros de Piezas Individuales</strong></summary>
-
-El maestro de piezas mantiene los atributos necesarios para identificar, localizar y reabastecer cada componente individual.
+<summary><strong>Hoja `02_MST_Part` — Maestro de Piezas Individuales</strong></summary>
 
 | Campo | Propósito |
 |---|---|
-| ID de Pieza | Identificador único de pieza |
-| Nombre de Pieza | Descripción legible para el negocio |
-| Fuente de Fabricación | Láser, Plegado o Mecanizado |
-| Especificación / Material | Especificación física para identificación |
-| Unidad | Unidad de cantidad estándar |
-| Ubicación Predeterminada en Supermercado | Dirección de almacenamiento físico |
-| Número Estándar de Paquete (SNP) | Cantidad de embalaje estándar |
-| Consumo Diario Promedio | Línea base de consumo |
-| Stock de Seguridad | Buffer de stock calculado redondeado a un múltiplo de embalaje |
-| Stock Máximo | Techo de inventario de referencia |
-| Estado de Activación | Indicador de completitud de datos maestros |
+| Part ID | Identificador único de pieza |
+| Part Name | Descripción legible |
+| Manufacturing Source | Laser, Bending o Machining |
+| Specification / Material | Especificación física / material |
+| Unit | Unidad estándar |
+| Default Supermarket Location | Ubicación física de almacenamiento |
+| Standard Number of Package (SNP) | Cantidad estándar por empaque |
+| Average Daily Consumption | Consumo promedio diario base |
+| Safety Stock | Stock de seguridad redondeado a múltiplos de empaque |
+| Maximum Stock | Techo de inventario de referencia |
+| Activation Status | Indicador de completitud de datos maestros |
 
-La implementación de referencia permite aproximadamente 500 piezas individuales. Los identificadores propuestos `P-1001` a `P-1500` son ejemplos ilustrativos más que un requisito de usar ese esquema de numeración.
-
-**Cálculo del stock de seguridad**
+**Cálculo de stock de seguridad y stock máximo**
 
 ```excel
 =IF(A4:A503="","",
@@ -359,22 +345,11 @@ La implementación de referencia permite aproximadamente 500 piezas individuales
 )
 ```
 
-Esta fórmula calcula una línea base de consumo con buffer y redondea el resultado hacia arriba a un múltiplo de la cantidad de embalaje estándar.
-
-La especificación define el stock máximo como el doble del stock de seguridad calculado:
-
 ```excel
 =IF(A4:A503="","",I4:I503*2)
 ```
 
-**Consideraciones importantes de implementación**
-
-- La línea base del stock de seguridad debe tener una base temporal claramente definida. La fórmula suministrada usa el consumo diario promedio pero no lo multiplica explícitamente por el plazo de reabastecimiento. Por lo tanto, el buffer no debe interpretarse como una política de inventario completa basada en el plazo de entrega.
-- `SNP` debe ser positivo antes de usarse como significancia de redondeo.
-- Los datos de consumo faltantes deben distinguirse del consumo cero genuino.
-- Una verificación de activación debe validar el identificador de pieza, la categoría de fuente, la ubicación y los atributos de embalaje antes de que la pieza sea usada por los cálculos de planificación.
-
-La fórmula de activación de muestra de la especificación es:
+**Validación de activación (referencia — adaptar por fila o con `MAP` para evaluación por matriz):**
 
 ```excel
 =IF(A4:A503="","",
@@ -386,29 +361,23 @@ La fórmula de activación de muestra de la especificación es:
 )
 ```
 
-Esto ilustra la lógica de validación prevista. Debido a que `OR` no evalúa independientemente cada fila de una matriz, la fórmula debe adaptarse a una implementación por filas o basada en `MAP` antes de usarse como control de validación de producción.
-
 </details>
 
 <details>
-<summary><strong>Hoja `03_MST_BOM` — Lista de Materiales de Ensamblajes de Soldadura</strong></summary>
-
-La BOM establece qué piezas individuales consume cada ensamblaje de soldadura.
+<summary><strong>Hoja `03_MST_BOM` — Lista de Materiales de Ensambles Soldados</strong></summary>
 
 | Campo | Propósito |
 |---|---|
-| ID de Ensamblaje | Identificador del ensamblaje de soldadura |
-| Nombre de Ensamblaje | Descripción del ensamblaje |
-| ID de Pieza | Identificador del componente |
-| Nombre de Pieza | Obtenido del maestro de piezas |
-| Fuente de Fabricación | Obtenida del maestro de piezas |
-| Ubicación de Almacenamiento Predeterminada | Obtenida del maestro de piezas |
-| Cantidad por Ensamblaje | Cantidad estándar de la pieza consumida por ensamblaje |
-| Validación de Relación | Confirma el registro de la pieza y una cantidad de consumo positiva |
+| Assembly ID | Identificador del ensamble soldado |
+| Assembly Name | Descripción del ensamble |
+| Part ID | Código del componente |
+| Part Name | Obtenido del maestro de piezas |
+| Manufacturing Source | Obtenido del maestro de piezas |
+| Default Storage Location | Obtenido del maestro de piezas |
+| Quantity per Assembly | Consumo estándar de la pieza por ensamble |
+| Relationship Validation | Verifica registro de pieza y cantidad positiva |
 
-El alcance de referencia es de aproximadamente 50 ensamblajes de soldadura, con potencialmente muchas filas de BOM por ensamblaje. La BOM es una tabla de relaciones, no un resumen de una fila por ensamblaje.
-
-**Obtener el nombre de la pieza**
+**Búsqueda de nombre, origen y validación BOM**
 
 ```excel
 =IF(C4:C1500="","",
@@ -421,8 +390,6 @@ El alcance de referencia es de aproximadamente 50 ensamblajes de soldadura, con 
 )
 ```
 
-**Obtener la fuente de fabricación**
-
 ```excel
 =IF(C4:C1500="","",
    XLOOKUP(
@@ -434,8 +401,6 @@ El alcance de referencia es de aproximadamente 50 ensamblajes de soldadura, con 
 )
 ```
 
-**Validar la relación BOM**
-
 ```excel
 =IF(A4:A1500="","",
    IF(
@@ -446,30 +411,12 @@ El alcance de referencia es de aproximadamente 50 ensamblajes de soldadura, con 
 )
 ```
 
-Los controles previstos son sencillos: cada pieza referenciada debe existir y cada relación BOM activa debe especificar una cantidad de consumo positiva.
-
-Para un libro de trabajo desplegado, estas fórmulas deben probarse en cuanto a comportamiento de matriz, claves duplicadas y registros incompletos. Un maestro de ensamblajes separado o un rango de búsqueda de ensamblajes distinto es preferible a buscar un nombre de ensamblaje contra filas de BOM repetidas cuando no se puede garantizar de otro modo la consistencia de los datos.
-
 </details>
 
 <details>
-<summary><strong>Hoja `04_MST_Station` — Estaciones y Configuración de Carritos</strong></summary>
+<summary><strong>Hoja `04_MST_Station` — Configuración de Estaciones y Carritos</strong></summary>
 
-Esta hoja mapea las estaciones de producción a los recursos logísticos internos que las sirven.
-
-| Campo | Propósito |
-|---|---|
-| ID de Estación | Identificador único de estación |
-| Nombre de Estación | Descripción legible de la estación |
-| Tipo de Estación | Robot o Manual |
-| ID de Carrito Predeterminado | Carrito de transporte de material asignado |
-| Capacidad del Carrito | Máximo de cajas de embalaje estándar por carrito |
-| Estado de Estación | Indicador de planificación y preparación |
-| Disponibilidad del Carrito | Estado actual registrado del carrito |
-
-El maestro de estaciones propuesto cubre aproximadamente 15–20 estaciones, dependiendo del taller real.
-
-**Obtener el último estado registrado del carrito**
+Mapea las estaciones de soldadura (robóticas o manuales) con sus carritos de transporte asignados y capacidad en cajas estándar.
 
 ```excel
 =IF(D4:D20="","",
@@ -484,41 +431,17 @@ El maestro de estaciones propuesto cubre aproximadamente 15–20 estaciones, dep
 )
 ```
 
-El argumento de búsqueda inversa solicita el último registro coincidente en el rango especificado. Solo es significativo si la clave de búsqueda y las convenciones de registro de eventos son confiables.
-
-Para uso en producción, el estado actual de un carrito debe derivarse de un historial de transacciones definido o de un único registro de estado autoritativo. Una simple búsqueda de última coincidencia no sustituye la validación de asignaciones superpuestas, devoluciones no confirmadas o identificadores de carrito duplicados.
-
 </details>
 
 </details>
 
 <details>
-<summary><strong>Módulo 2 — Motor de Planificación y Demanda</strong></summary>
+<summary><strong>Módulo 2 — Planificación y Motor de Demanda</strong></summary>
 
 <details>
-<summary><strong>Hoja `05_PLN_Shift` — Plan de Producción por Turno</strong></summary>
+<summary><strong>Hoja `05_PLN_Shift` — Programa de Producción por Turno</strong></summary>
 
-Esta hoja de cálculo es el punto de entrada operativo del programa de producción.
-
-| Campo | Propósito |
-|---|---|
-| Fecha de Producción | Fecha de ejecución planificada |
-| ID de Turno | Designación del turno |
-| ID de Estación | Estación de soldadura objetivo |
-| ID de Ensamblaje | Ensamblaje de soldadura planificado |
-| Cantidad Planificada | Producción objetivo del ensamblaje |
-| Estado del Plan | Planificado, Liberado o Completado |
-| Nombre de Ensamblaje | Descripción del ensamblaje obtenida |
-| Tipo de Estación | Clasificación de estación obtenida |
-| Tipos de Pieza Requeridos | Número de componentes BOM distintos |
-| Cantidad Total de Piezas | Cantidad total de componentes requerida |
-| Clave de Plan Única | Clave compuesta para verificaciones de planes duplicados |
-
-Una clave de plan puede combinar la fecha de producción, el turno, la estación y el ensamblaje. Sin embargo, la definición de negocio debe determinar si se prohíben múltiples líneas para el mismo ensamblaje y estación o si deben agregarse. Una clave compuesta por sí sola no impone esa política.
-
-**Obtener el nombre del ensamblaje**
-
-La especificación fuente proporciona un patrón de búsqueda basado en el identificador del ensamblaje. En una implementación de producción, use un maestro de ensamblajes único como fuente de búsqueda en lugar de depender de un identificador de ensamblaje repetido en una tabla de relaciones BOM.
+Punto de entrada operativo donde se registran fecha, turno, estación, ensamble, cantidad planificada y estado (`Planned`, `Released`, `Completed`), junto con una clave compuesta única para detectar duplicados.
 
 ```excel
 =IF(D4:D100="","",
@@ -531,62 +454,22 @@ La especificación fuente proporciona un patrón de búsqueda basado en el ident
 )
 ```
 
-`AssemblyMaster` es un nombre de tabla recomendado para este patrón de implementación. Debe crearse y poblarse antes de poder usar la fórmula.
-
-Las validaciones de planificación deben rechazar o marcar:
-
-- Identificadores de estación desconocidos.
-- Identificadores de ensamblaje desconocidos.
-- Cantidades planificadas no positivas.
-- Identificadores de turno inválidos.
-- Planes duplicados o en conflicto según la política de programación elegida.
-- Planes cuyo BOM requerido esté incompleto o sea inválido.
-
 </details>
 
 <details>
-<summary><strong>Hoja `06_ENG_Demand` — Motor de Demanda de Material</strong></summary>
+<summary><strong>Hoja `06_ENG_Demand` — Motor de Demanda de Materiales</strong></summary>
 
-El motor de demanda traduce los planes de producción a nivel de ensamblaje en requisitos de piezas individuales.
+Traduce los planes a nivel ensamble en demanda exacta por componente individual. Para una cantidad planificada de ensamble $Q_a$ y un consumo estándar $B_{a,p}$, la demanda bruta de la pieza $p$ es:
 
-Su secuencia de cálculo es:
-
-1. Leer los registros válidos del plan de producción.
-2. Seleccionar las filas de BOM aplicables para cada ensamblaje planificado.
-3. Multiplicar las cantidades de ensamblaje planificadas por la cantidad estándar de cada pieza por ensamblaje.
-4. Retener el contexto de fecha, turno, estación, ensamblaje y pieza para cada registro de demanda.
-5. Agregar los requisitos cuando la vista de control de inventario necesita un total a nivel de pieza.
-6. Comparar la demanda con la medida de inventario disponible definida.
-7. Marcar los faltantes y exponer los resultados a los flujos de trabajo de reabastecimiento y logística.
-
-Para una cantidad de ensamblaje planificada \(Q_a\), y un consumo estándar de componente \(B_{a,p}\), la demanda bruta de la pieza \(p\) es:
-
-\[
-D_p=\sum_a Q_a B_{a,p}
-\]
-
-La sumación se aplica al alcance del plan de producción seleccionado. Si el alcance es un turno y una estación, solo los planes que pertenecen a ese turno y estación deben contribuir al resultado.
-
-**Patrón de cálculo ilustrativo**
+$$
+D_p = \sum_a Q_a B_{a,p}
+$$
 
 ```excel
 =PlannedAssemblyQty*QtyPerAssembly
 ```
 
-Para un libro de trabajo real, el motor de demanda debe usar una relación explícita entre los registros del plan y las filas de BOM. Una búsqueda directa es insuficiente cuando un ensamblaje contiene múltiples piezas componentes.
-
-El motor debe conservar suficiente detalle para responder cuatro preguntas separadas:
-
-- ¿Qué pieza se requiere?
-- ¿Cuántas unidades se requieren?
-- ¿Qué turno y estación crean el requisito?
-- ¿Qué ensamblaje y relación BOM generaron la demanda?
-
-Este detalle es esencial cuando la misma pieza individual es compartida por varios ensamblajes o estaciones de producción.
-
-**La demanda bruta no es lo mismo que la demanda neta de reabastecimiento.** La demanda bruta representa las cantidades de componentes implícitas en el plan de producción. El reabastecimiento neto también debe considerar la posición de stock definida, el material ya asignado a otros requisitos, las cantidades entrantes confirmadas y cualquier consumo aprobado o ajuste de inventario.
-
-La ecuación exacta de disponibilidad y sus salvaguardas se tratan en la especificación de la capa de ejecución en la Parte 3.
+**La demanda bruta no equivale a la reposición neta:** la reposición neta debe considerar además el saldo físico, reservas de otros turnos, entradas confirmadas y ajustes autorizados.
 
 </details>
 
@@ -596,76 +479,31 @@ La ecuación exacta de disponibilidad y sus salvaguardas se tratan en la especif
 <summary><strong>Módulo 3 — Inventario de Supermercado y Ejecución Logística</strong></summary>
 
 <details>
-<summary><strong>Hoja `07_INV_Super` — Monitoreo del Inventario del Supermercado</strong></summary>
+<summary><strong>Hoja `07_INV_Super` — Monitoreo de Inventario en Supermercado</strong></summary>
 
-Esta hoja consolida la posición de material y traduce los faltantes en señales de reabastecimiento.
+Consolida saldos iniciales, recepciones, consumo acumulado, inventario físico, reservas/entradas, disponible neto, demanda, faltantes y cantidad sugerida de reposición.
 
-| Columna | Campo | Propósito |
-|---|---|---|
-| A | ID de Pieza | Identificador de la pieza individual |
-| B | Nombre de Pieza | Descripción legible de la pieza |
-| C | Fuente de Fabricación | Láser, Plegado o Mecanizado |
-| D | Stock Inicial | Inventario arrastrado |
-| E | Cantidad Recibida | Recepciones de material aguas arriba |
-| F | Consumo Acumulado | Consumo de material derivado de los informes de producción |
-| G | Stock Físico Disponible | Inventario físico registrado actual |
-| H | Stock Reservado / Entrante | Inventario asociado con reservas o movimientos entrantes, según lo defina la implementación |
-| I | Stock Neto Disponible | Inventario disponible para el cálculo de planificación relevante |
-| J | Cantidad Requerida | Referencia de demanda para el alcance de planificación seleccionado |
-| K | Cantidad de Faltante | Déficit de material calculado |
-| L | Estado de Reabastecimiento | Normal, Replenish o Urgent |
-| M | Cantidad de Reabastecimiento Sugerida | Cantidad recomendada alineada al embalaje |
-| N | Ajuste de Recuento Físico | Corrección de stock aprobada |
+**Inventario físico disponible (On-hand)**
 
-La especificación distingue el inventario físico del inventario neto disponible. Esa distinción es esencial: el material ya comprometido con un requisito de producción no debe tratarse como libremente disponible para satisfacer otro requisito.
-
-**Inventario físico disponible**
-
-La ecuación de stock prevista es:
-
-\[
-\text{On-hand}=\text{Opening Stock}+\text{Receipts}+\text{Adjustments}-\text{Consumption}
-\]
+$$
+\text{On-hand} = \text{Opening Stock} + \text{Receipts} + \text{Adjustments} - \text{Consumption}
+$$
 
 **Inventario neto disponible**
 
-El tratamiento exacto de las cantidades entrantes y reservadas debe definirse de manera consistente. Un modelo de control recomendado es:
+$$
+\text{Net Available} = \text{On-hand} - \text{Reservations} + \text{Eligible Confirmed Inbound}
+$$
 
-\[
-\text{Net Available}
-=
-\text{On-hand}
--\text{Reservations}
-+\text{Eligible Confirmed Inbound}
-\]
+**Cálculo de faltante**
 
-Las cantidades entrantes deben incluirse solo cuando la política operativa permita explícitamente contarlas hacia la disponibilidad. Las recepciones no confirmadas no deben tratarse como stock físicamente recibido.
+Para una demanda $R$ y una cantidad disponible $A$:
 
-**Cálculo del faltante**
+$$
+\text{Shortage} = \max(0, R - A)
+$$
 
-Para una cantidad requerida \(R\) y una cantidad disponible \(A\):
-
-\[
-\text{Shortage}=\max(0,R-A)
-\]
-
-Esta es una relación de planificación, no una política completa de reabastecimiento. Los requisitos de stock de seguridad, la demanda futura y las asignaciones de material deben considerarse por separado al determinar la cantidad final de reabastecimiento.
-
-**Estado de Reabastecimiento**
-
-La configuración de referencia usa tres estados:
-
-| Estado | Significado operativo |
-|---|---|
-| `Normal` | Ninguna intervención de reabastecimiento está indicada actualmente por la regla configurada |
-| `Replenish` | El inventario ha cruzado el umbral de reabastecimiento definido |
-| `Urgent` | Una condición de faltante crítico requiere atención inmediata |
-
-El umbral de emergencia está configurado en `01_SYS!D9`. El disparador exacto debe conectarse a una base temporal claramente definida y una tasa de consumo. El valor de referencia de `0.50` no debe tratarse como una regla universal de emergencia sin validar su unidad y significado operativo.
-
-**Cantidad de Reabastecimiento Sugerida**
-
-La especificación propone redondear el reabastecimiento a un múltiplo de embalaje estándar y considerar tanto la cantidad requerida como el stock de seguridad.
+**Cantidad sugerida de reposición**
 
 ```excel
 =LET(
@@ -689,60 +527,14 @@ La especificación propone redondear el reabastecimiento a un múltiplo de embal
 )
 ```
 
-Este es un patrón de fórmula de referencia, no una fórmula lista para usar verificada para cada diseño de stock. Antes del despliegue, confirme si la columna E representa recepciones ya incluidas en la columna I. Si la misma cantidad entrante se cuenta dos veces, la recomendación de reabastecimiento quedará subestimada.
-
-Una implementación de producción también debe distinguir recepciones físicas, cantidades entrantes elegibles, reservas y ajustes de inventario en lugar de depender de campos de stock ambiguos.
+Verifica antes de implementar si la columna E ya está incluida en la columna I para evitar descontar dos veces las recepciones.
 
 </details>
 
 <details>
 <summary><strong>Hoja `08_LOG_Trolley` — Carga de Carritos y Tareas de Entrega</strong></summary>
 
-Esta hoja de cálculo convierte los requisitos de material en tareas logísticas internas accionables.
-
-| Campo | Propósito |
-|---|---|
-| ID de Tarea | Identificador único de tarea de entrega |
-| ID de Turno | Turno de producción objetivo |
-| ID de Estación | Destino de entrega |
-| ID de Carrito | Carrito de transporte asignado |
-| ID de Pieza | Material entregado |
-| Carga de Cantidad | Cantidad planificada para la tarea |
-| Estado del Kit | Ready, Partly o Blocked |
-| Estado de Tarea | Loading, In-Transit o Delivered |
-| Confirmación de Despacho | Confirmación de carga física y salida |
-| Hora de Confirmación de Entrega | Hora de llegada registrada |
-| Personal de Entrega | Operador responsable |
-| Advertencia de Capacidad | Verificación de capacidad de embalaje del carrito |
-
-**Identificador de tarea**
-
-```excel
-=IF(B4:B1000="","",
-   "TSK-"&TEXT(ROW(A4:A1000)-3,"0000")
-)
-```
-
-El patrón de referencia genera un identificador formateado basado en la fila de la hoja. Para una trazabilidad duradera, use una clave de tarea única que no se reutilice después de ordenar, eliminar o reconstruir la lista de tareas.
-
-**Asignar el carrito predeterminado**
-
-```excel
-=IF(C4:C1000="","",
-   XLOOKUP(
-      C4:C1000,
-      '04_MST_Station'!$A$4:$A$20,
-      '04_MST_Station'!$D$4:$D$20,
-      "TR-DEFAULT"
-   )
-)
-```
-
-Un identificador de carrito alternativo no debe interpretarse como una asignación física confirmada. Los mapeos desconocidos de estación a carrito deben producir una excepción visible y requerir resolución antes del despacho.
-
-**Preparación del kit**
-
-La especificación suministrada define la preparación completa al 100% y un umbral de advertencia al 80%.
+Convierte requerimientos en tareas accionables de logística interna (`Task ID`, turno, estación, carrito, pieza, cantidad, estado del kit `Ready`/`Partly`/`Blocked`, estado de entrega y alerta de sobrecarga).
 
 ```excel
 =LET(
@@ -764,12 +556,6 @@ La especificación suministrada define la preparación completa al 100% y un umb
 )
 ```
 
-Esta fórmula ilustra la lógica de umbral para un requisito de material individual. Un cálculo de preparación de kit a nivel de producción **debe evaluar todas las piezas requeridas para la estación y el turno objetivo**. La cantidad disponible de una sola pieza dividida por su cantidad de carga no es, por sí sola, prueba de que todo el kit esté completo.
-
-La compuerta de despacho debe usar por lo tanto el conjunto completo de requisitos, validar que cada pieza requerida esté disponible en cantidad suficiente y evitar que el material se asigne a múltiples tareas.
-
-**Verificación de capacidad del carrito**
-
 ```excel
 =LET(
    snp,
@@ -789,66 +575,19 @@ La compuerta de despacho debe usar por lo tanto el conjunto completo de requisit
 )
 ```
 
-Esta es una verificación de referencia basada en múltiplos de embalaje. La implementación debe establecer si la capacidad se mide por línea de pieza, por carrito o en toda la carga. Un carrito real puede contener múltiples tipos de piezas; validar cada línea de forma independiente no garantiza que la carga combinada se mantenga dentro de su capacidad física.
-
-Una tarea de carrito debe progresar a través de estados operativos explícitos. Las confirmaciones de despacho, entrega y devolución o disponibilidad deben registrarse como eventos separados donde el taller los requiera.
+En producción real, tanto la disponibilidad del kit como la capacidad del carrito deben evaluarse sobre el *conjunto completo* de piezas requeridas por la estación y la carga combinada del carrito.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Módulo 4 — Retroalimentación y Monitoreo de Producción</strong></summary>
+<summary><strong>Módulo 4 — Retroalimentación de Producción y Monitoreo</strong></summary>
 
 <details>
-<summary><strong>Hoja `09_ACT_Report` — Informes de Producción Real</strong></summary>
+<summary><strong>Hoja `09_ACT_Report` — Reporte de Producción Real y Consumo</strong></summary>
 
-Esta hoja de cálculo registra la producción real de las estaciones de soldadura robotizadas y manuales.
-
-| Campo | Propósito |
-|---|---|
-| ID de Informe | Registro de informe único |
-| Fecha de Informe | Fecha real de reporte |
-| ID de Turno | Turno de producción |
-| ID de Estación | Estación que reporta |
-| ID de Ensamblaje | Ensamblaje de soldadura completado |
-| Cantidad Buena Real | Producción aceptada |
-| Cantidad de Merma | Ensamblajes rechazados registrados |
-| Notas de Tiempo Muerto | Notas de faltante, equipo u otras interrupciones |
-| Cantidad Planificada | Objetivo de producción correspondiente |
-| Cantidad de Variación | Producción buena real menos plan |
-| Alarma de Merma | Verificación de tasa de merma configurada |
-| Estado de Validación | Indicador de validez del registro |
-
-**Obtener el plan de producción correspondiente**
-
-```excel
-=IF(A4:A2000="","",
-   XLOOKUP(
-      TEXT(B4:B2000,"yyyymmdd")&"_"&
-      C4:C2000&"_"&
-      D4:D2000&"_"&
-      E4:E2000,
-      '05_PLN_Shift'!$K$4:$K$100,
-      '05_PLN_Shift'!$E$4:$E$100,
-      0
-   )
-)
-```
-
-La clave del plan debe usar la misma normalización de fecha y texto en ambos lados. El formato de fecha, los espacios finales y los códigos inconsistentes de estación o ensamblaje pueden hacer que registros válidos no coincidan.
-
-Si se permiten múltiples informes contra un plan de producción, el objetivo no debe contarse repetidamente como si cada informe fuera un plan separado. Una implementación de producción debe agregar la producción real por la clave de planificación completa.
-
-**Variación de producción**
-
-```excel
-=IF(A4:A2000="","",F4:F2000-I4:I2000)
-```
-
-Un resultado positivo indica producción por encima del objetivo correspondiente; un resultado negativo indica un déficit.
-
-**Monitoreo de tasa de merma**
+Registra unidades buenas ($Q_g$), merma ($Q_s$), notas de paro, variación contra plan y alarmas de merma por encima de la tolerancia configurada (`2%` por defecto).
 
 ```excel
 =IF(A4:A2000="","",
@@ -865,71 +604,20 @@ Un resultado positivo indica producción por encima del objetivo correspondiente
 )
 ```
 
-La tasa de merma de referencia se calcula como merma dividida por producción buena más merma. La tolerancia predeterminada es del 2%, pero el umbral real debe aprobarse para el proceso de manufactura relevante.
+Bajo la regla de consumo completo para unidades buenas y rechazadas, el consumo teórico del componente $p$ es:
 
-**Validación de producción**
+$$
+C_p = (Q_g + Q_s) \times B_p
+$$
 
-Un informe debe aceptarse solo cuando la estación y el ensamblaje existen en sus datos maestros y todas las cantidades cumplen las restricciones definidas.
-
-Como mínimo:
-
-- La producción buena debe ser no negativa.
-- La cantidad de merma debe registrarse explícitamente, usando cero cuando no hubo merma.
-- La estación y el ensamblaje deben estar registrados.
-- El informe debe tener un identificador único.
-- La fecha, el turno y la estación deben coincidir con un contexto de reporte válido.
-- Los registros duplicados o en conflicto deben marcarse antes de aplicar su consumo al inventario.
+Cada reporte validado debe descontarse del inventario como máximo una vez, evitando duplicados mediante identificadores únicos de reporte.
 
 </details>
 
 <details>
-<summary><strong>Consumo de Producción y Retroalimentación de Inventario</strong></summary>
+<summary><strong>Hoja `10_DSH_Board` — Tablero de Operaciones en Planta</strong></summary>
 
-Los informes de producción real son la fuente de retroalimentación para el modelo de material.
-
-Para un ensamblaje con producción buena \(Q_g\), merma registrada \(Q_s\), y una cantidad de BOM por ensamblaje \(B_p\), una regla posible de consumo bruto es:
-
-\[
-C_p=(Q_g+Q_s)\times B_p
-\]
-
-Esta ecuación asume que tanto los ensamblajes aceptados como los desechados consumen la cantidad estándar completa de cada componente. Cuando los patrones reales de merma difieren, el taller debe definir la política de consumo apropiada.
-
-El modelo de inventario debe usar una política consistente para:
-
-- El consumo teórico basado en BOM.
-- La producción buena y la merma.
-- Las salidas reales de material, si se registran por separado.
-- Las reversiones y correcciones.
-- La prevención de informes duplicados.
-
-Un informe no debe reducir el inventario más de una vez. La especificación fuente describe la retroalimentación de consumo basada en BOM, pero no establece un libro contable de transacciones completo con identificadores de registro inmutables. Ese control debe implementarse y probarse antes de que el libro de trabajo se use como registro autoritativo de inventario.
-
-</details>
-
-<details>
-<summary><strong>Hoja `10_DSH_Board` — Panel de Operaciones de Planta</strong></summary>
-
-El panel consolida la información operativa para supervisores de producción y despachadores.
-
-El área de filtros de referencia contiene:
-
-| Celda | Filtro |
-|---|---|
-| `B2` | Fecha de producción |
-| `D2` | Turno |
-| `F2` | Estación objetivo o todas las estaciones |
-
-Las áreas propuestas de KPI y monitoreo incluyen:
-
-- Cumplimiento de producción del turno.
-- Tasa de entrega de kit completo.
-- Número de estaciones con preparación de material bloqueada.
-- Número de tipos de pieza afectados por faltantes.
-- Cantidades de reabastecimiento por fuente de fabricación aguas arriba.
-- Una lista clasificada de los faltantes más críticos.
-
-**Cumplimiento de producción**
+Consolida cumplimiento de producción, tasa de kits completos, número de estaciones bloqueadas, piezas con faltante, reposición agregada por origen (Láser, Doblado, Mecanizado) y ranking dinámico de faltantes críticos con `FILTER`, `SORT`, `HSTACK` y `CHOOSEROWS`.
 
 ```excel
 =LET(
@@ -951,370 +639,116 @@ Las áreas propuestas de KPI y monitoreo incluyen:
 )
 ```
 
-Este es un cálculo de referencia. Debe extenderse al filtro de estación y a la política de estado del plan seleccionada. La producción real debe agregarse contra el alcance del plan apropiado para evitar porcentajes engañosos.
-
-**Tasa de kit completo**
-
-```excel
-=LET(
-   targetShift,$D$2,
-   totTasks,COUNTIF('08_LOG_Trolley'!$B$4:$B$1000,targetShift),
-   readyTasks,
-      COUNTIFS(
-         '08_LOG_Trolley'!$B$4:$B$1000,targetShift,
-         '08_LOG_Trolley'!$G$4:$G$1000,"Ready"
-      ),
-   IF(totTasks=0,"No Delivery Tasks",readyTasks/totTasks)
-)
-```
-
-Esta métrica depende de la granularidad de la tarea. Si una única tarea de entrega de carrito representa una pieza en lugar de un kit completo de estación, el resultado es una tasa de preparación de tareas, no una tasa de kit completo de estación. La etiqueta del panel debe reflejar la medición implementada.
-
-**Recuento de estaciones bloqueadas**
-
-Cuente las estaciones únicas con estado bloqueado en el turno seleccionado. Contar las líneas de material bloqueadas en lugar de las estaciones únicas exagerará el número de estaciones afectadas.
-
-**Recuento de piezas con faltante**
-
-Cuente las piezas registradas únicas cuyo faltante calculado sea positivo. Excluya las filas en blanco y los registros maestros inválidos.
-
-**Resumen de reabastecimiento aguas arriba**
-
-Agregue la cantidad de reabastecimiento sugerida por fuente de fabricación:
-
-- Corte láser.
-- Plegado.
-- Mecanizado.
-
-Esto brinda a los equipos de producción aguas arriba una vista consolidada de la cantidad requerida por fuente. El resultado sigue siendo una señal de planificación hasta que el trabajo aguas arriba haya sido aceptado, producido y recibido físicamente.
-
-**Clasificación de faltantes**
-
-El diseño de referencia usa funciones de matriz dinámica como `FILTER`, `SORT`, `HSTACK` y `CHOOSEROWS` para generar una lista clasificada de faltantes.
-
-Una clasificación válida debe incluir el ID de pieza, la descripción, la fuente de fabricación o ubicación de almacenamiento, la cantidad disponible, la cantidad de faltante y la cantidad de reabastecimiento sugerida. La clave de ordenamiento debe definirse explícitamente y no debe confundir el faltante absoluto más grande con el riesgo más urgente de tiempo hasta desabastecimiento.
-
 </details>
 
 </details>
 
 <details>
-<summary><strong>Referencia de Fórmulas</strong></summary>
+<summary><strong>Referencia de Fórmulas, Validaciones y Tres Trampas Comunes</strong></summary>
 
-Los siguientes grupos resumen los patrones de cálculo principales utilizados en toda la arquitectura propuesta.
+**Verificaciones de integridad antes del despliegue:**
+1. Cada ensamble planificado tiene un BOM válido.
+2. Cada componente del BOM existe en el maestro de piezas con origen y ubicación.
+3. Cada requerimiento es trazable a su plan de turno y línea BOM.
+4. La disponibilidad usa una política uniforme para stock físico, reservas, entradas y ajustes.
+5. Cada reporte de producción aplica consumo como máximo una vez.
+6. Un carrito con asignación activa no se considera disponible hasta confirmar retorno.
+7. Una entrega no se marca completa solo por haber sido despachada.
+8. El dashboard usa filtros consistentes de fecha, turno y estación.
+9. Los cambios en `01_SYS` se propagan a todos los cálculos dependientes.
+10. Los valores faltantes o inválidos se distinguen siempre de un cero real.
 
-<details>
-<summary><strong>Fórmulas de configuración y datos maestros</strong></summary>
-
-| Propósito | Fórmula o función | Objetivo de control |
-|---|---|---|
-| Visualización de parámetros | `TEXT`, concatenación | Hacer legibles los ajustes compartidos |
-| Validación de parámetros | `IF`, `ISNUMBER`, comprobaciones de rango | Marcar ajustes faltantes o inválidos |
-| Recuperación de datos maestros | `XLOOKUP` | Recuperar nombres, categorías de fuente y ubicaciones |
-| Validación de relación BOM | `MATCH`, `ISNUMBER` | Prevenir relaciones de piezas no registradas |
-| Redondeo de stock de seguridad | `CEILING.MATH` | Alinear los buffers de inventario con las cantidades de embalaje |
-| Agregación basada en tablas | `SUMIFS`, `COUNTIFS` | Agregar registros operativos con criterios explícitos |
-
-</details>
-
-<details>
-<summary><strong>Fórmulas de planificación e inventario</strong></summary>
-
-| Propósito | Fórmula o función | Objetivo de control |
-|---|---|---|
-| Expansión de plan a BOM | Cantidad del plan × uso de BOM | Calcular la demanda bruta de componentes |
-| Agregación de demanda a nivel de pieza | `SUMIFS` | Combinar la demanda en el alcance de planificación definido |
-| Cálculo de faltante | `MAX(0, required - available)` | Prevenir valores de faltante negativos |
-| Cantidad de reabastecimiento | `LET`, `XLOOKUP`, `CEILING.MATH` | Aplicar stock de seguridad y redondeo de paquete |
-| Clasificación de reabastecimiento | `IF` con umbrales configurados | Exponer estados Normal, Replenish y Urgent |
-| Clasificación de faltantes | `FILTER`, `SORT`, `CHOOSEROWS` | Priorizar excepciones visibles de material |
+**Tres trampas que atrapan incluso a planificadores experimentados:**
+1. **Un saldo positivo no demuestra disponibilidad de producción:** El inventario agregado ignora reservas y demandas competidoras. Libera el plan solo tras evaluar disponibilidad neta y kit completo.
+2. **Una línea lista no equivale a un kit completo:** Una sola pieza crítica faltante detiene la estación. Evalúa todas las piezas del kit y la capacidad combinada del carrito antes de despachar.
+3. **Un reporte cargado puede crear falsa confianza de stock:** Reportes duplicados o mal emparejados distorsionan el inventario. Valida IDs únicos y políticas claras de merma antes de descontar stock.
 
 </details>
 
 <details>
-<summary><strong>Fórmulas de logística, reportes y panel</strong></summary>
+<summary><strong>Ejemplo Práctico, Ciclo Diario y Solución de Problemas</strong></summary>
 
-| Propósito | Fórmula o función | Objetivo de control |
-|---|---|---|
-| Identificación de tareas | `TEXT`, `ROW` | Generar referencias de tarea legibles |
-| Mapeo de estación a carrito | `XLOOKUP` | Recuperar el recurso de transporte configurado |
-| Clasificación de preparación | `LET`, comparaciones de umbrales | Clasificar la preparación de entrega |
-| Coincidencia de plan de producción | `XLOOKUP` con clave compuesta | Recuperar la cantidad del plan correspondiente |
-| Variación de producción | Producción real − plan | Cuantificar la brecha de producción |
-| Monitoreo de merma | `LET`, cálculo de ratio | Comparar la merma contra la tolerancia configurada |
-| Agregación de KPI | `SUMIFS`, `COUNTIFS` | Resumir los resultados de producción y entrega |
+**Escenario de ejemplo:** Un turno programa 20 ensambles soldados. Cada ensamble requiere 4 unidades de `P-1001` y 2 unidades de `P-1002`.
 
-</details>
-
-**Compatibilidad de fórmulas:** El diseño usa la funcionalidad de matriz dinámica de Microsoft 365, incluidas `FILTER`, `LET`, `HSTACK` y `CHOOSEROWS`. La disponibilidad varía según la versión de Excel. Valide cada fórmula en el entorno de destino antes del lanzamiento.
-
-Las fórmulas en este README son implementaciones de referencia y patrones de diseño, no una afirmación de que ya se ha entregado un libro de trabajo completamente probado. Cuando una expresión usa un nombre de tabla recomendado, un campo de marcador de posición o un rango ilustrativo, esa referencia debe mapearse a la estructura real del libro de trabajo.
-
-</details>
-
-<details>
-<summary><strong>Reglas de Validación</strong></summary>
-
-| Campo o control | Regla | Comportamiento de error requerido |
-|---|---|---|
-| ID de Pieza | Debe ser único y no vacío para los registros activos | Marcar duplicados o identificadores faltantes |
-| Fuente de fabricación | Debe ser Láser, Plegado o Mecanizado | Rechazar o marcar categorías no soportadas |
-| Ubicación en supermercado | Debe estar presente para una pieza activa | Marcar los datos maestros como incompletos |
-| SNP | Debe ser numérico y mayor que cero | Bloquear el redondeo de paquete y la liberación de tareas |
-| Consumo diario promedio | Debe ser numérico y tener una base temporal definida | Marcar entradas faltantes o inconsistentes |
-| ID de Pieza de BOM | Debe existir en el maestro de piezas | Marcar una relación BOM inválida |
-| Cantidad de BOM | Debe ser mayor que cero para relaciones activas | Prevenir cálculos de demanda inválidos |
-| ID de Estación | Debe existir en el maestro de estaciones | Marcar referencias de estación inválidas |
-| Asignación de carrito | Debe mapear a un recurso registrado | Bloquear asignaciones no confirmadas |
-| Cantidad planificada | Debe ser un entero positivo para un plan de producción liberado | Marcar cantidades de producción inválidas |
-| ID de Turno | Debe coincidir con el diccionario de turnos configurado | Rechazar valores de turno no soportados |
-| Unicidad del plan | Debe seguir la política aprobada de planes duplicados | Marcar registros duplicados o en conflicto |
-| Recepción de inventario | Debe reflejar cantidades físicamente recibidas bajo la política de registro definida | Prevenir que recepciones no confirmadas se traten como stock |
-| Ajuste de inventario | Debe registrarse con una razón y un proceso de corrección autorizado | Marcar correcciones no soportadas |
-| ID de informe de producción | Debe ser único | Prevenir registros duplicados de consumo |
-| Cantidad buena real | Debe ser no negativa | Marcar informes de producción inválidos |
-| Cantidad de merma | Debe ingresarse explícitamente y ser no negativa | Rechazar registros de merma incompletos o inválidos |
-| Contexto del informe de producción | Fecha, turno, estación y ensamblaje deben ser válidos | Marcar informes no coincidentes o ambiguos |
-| Preparación de kit | Debe evaluar el conjunto completo de requisitos para el alcance previsto | Bloquear el despacho cuando el material requerido no esté disponible |
-| Capacidad del carrito | Debe evaluar la carga combinada contra la capacidad real | Marcar cargas sobrecargadas |
-| Salida de matriz dinámica | El área de derrame debe permanecer despejada | Resolver `#SPILL!` antes de usar la salida |
-| Entradas de fórmulas | Deben usar tipos numéricos o de texto válidos según lo definido | Marcar números con formato de texto e identificadores malformados |
-| Denominadores del panel | Deben ser válidos para el alcance de reporte seleccionado | Mostrar un estado explícito de sin plan o sin tareas en lugar de implicar un rendimiento normal |
-
-<details>
-<summary><strong>Comprobaciones de Integridad entre Módulos</strong></summary>
-
-Antes del despliegue operativo, verifique que:
-
-1. Cada ensamblaje activo del plan de producción tenga una BOM válida.
-2. Cada pieza de la BOM se mapee a una pieza registrada con una fuente y ubicación válidas.
-3. Cada requisito de producción pueda rastrearse hasta su plan y relación BOM.
-4. La disponibilidad de inventario use un tratamiento consistente del stock físico, reservas, cantidades entrantes y ajustes.
-5. Cada informe de producción contribuya al consumo de inventario como máximo una vez.
-6. Un carrito no pueda tratarse como disponible mientras tenga una asignación activa sin resolver.
-7. Una entrega no se marque como completa solo porque una tarea fue despachada.
-8. Las métricas del panel usen fechas, turnos, filtros de estación y reglas de agregación consistentes.
-9. Los cambios de parámetros se propaguen a todos los cálculos dependientes previstos.
-10. Las entradas faltantes o inválidas permanezcan distinguibles de los valores cero genuinos.
-
-La especificación original de arquitectura proporciona una verificación cruzada a nivel de campo y un mapa de referencia de parámetros. Esos documentos establecen la cobertura de diseño prevista; no deben interpretarse como evidencia independiente de pruebas en tiempo de ejecución para un libro de trabajo terminado.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Tres Trampas que Atrapan Incluso a Planificadores de Producción con Experiencia</strong></summary>
-
-<details>
-<summary><strong>Trampa 1 — Un saldo de inventario positivo no demuestra preparación para la producción</strong></summary>
-
-**Decisión:** Liberar un plan de soldadura porque el supermercado muestra suficiente inventario total.
-
-**Fallo oculto:** El saldo de stock no tiene en cuenta todos los requisitos en competencia, las reservas ni las restricciones de entrega física.
-
-**Por qué falla el razonamiento:** El inventario puede existir en agregado mientras que las piezas específicas requeridas para una estación no están disponibles en la cantidad requerida o están comprometidas en otro lugar.
-
-**Enfoque corregido:** Calcule la demanda por pieza y alcance de planificación, derive la disponibilidad neta y verifique el kit completo antes del despacho.
-
-**Implicación de la decisión:** Libere el plan solo después de evaluar la preparación del material contra los requisitos reales de componentes.
-
-<details>
-<summary><strong>Referencia de cálculo</strong></summary>
-
-```text
-Gross demand = Planned assembly quantity × BOM usage
-
-Shortage = MAX(0, Required quantity − Net available quantity)
-
-Ready = Every required part satisfies the defined availability condition
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Trampa 2 — Una tarea de entrega no es lo mismo que un kit completo</strong></summary>
-
-**Decisión:** Despachar un carrito porque una de sus líneas de material parece lista.
-
-**Fallo oculto:** El cálculo de preparación evalúa una pieza o línea individual en lugar de todos los componentes que necesita la estación.
-
-**Por qué falla el razonamiento:** Una sola pieza crítica faltante puede impedir la producción incluso cuando el resto de la carga está disponible.
-
-**Enfoque corregido:** Agregue la preparación en el conjunto completo de componentes requeridos, verifique el embalaje y la capacidad del carrito, y valide el estado de despacho.
-
-**Implicación de la decisión:** Un carrito está listo para despacho solo cuando se cumplen las reglas reales a nivel de kit y la asignación es válida.
-
-<details>
-<summary><strong>Referencia de cálculo</strong></summary>
-
-```text
-For each required part:
-    Check required quantity against eligible available quantity.
-
-For the complete kit:
-    Check every required part.
-    Check combined trolley capacity.
-    Check trolley assignment and current status.
-
-Dispatch:
-    Permit only when the configured release conditions are satisfied.
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Trampa 3 — La producción reportada puede crear una falsa confianza en el inventario</strong></summary>
-
-**Decisión:** Confiar en el saldo de inventario actualizado inmediatamente después de ingresar un informe de producción.
-
-**Fallo oculto:** El informe puede estar duplicado, incompleto, sin coincidencia con un plan o ser inconsistente con la política de consumo.
-
-**Por qué falla el razonamiento:** Aplicar repetidamente el mismo informe puede deducir el mismo consumo teórico más de una vez. Un tratamiento incorrecto de la merma también puede distorsionar la posición de stock.
-
-**Enfoque corregido:** Valide el identificador del informe y el contexto de producción, defina las reglas de consumo de producción buena y merma, y use un proceso de registro controlado.
-
-**Implicación de la decisión:** Los cambios de inventario deben seguir eventos de producción validados, con correcciones rastreables a sus registros de origen.
-
-<details>
-<summary><strong>Referencia de cálculo</strong></summary>
-
-```text
-Theoretical component consumption
-    = Reported consumed assembly quantity × BOM usage
-
-Apply the consumption once per validated report.
-Reconcile inventory corrections through an explicit adjustment process.
-```
-
-</details>
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>Escenario de Ejemplo</strong></summary>
-
-Considere un turno hipotético programado para producir 20 ensamblajes de soldadura. Cada ensamblaje requiere cuatro unidades de la Pieza P-1001 y dos unidades de la Pieza P-1002.
-
-| Entrada | Pieza P-1001 | Pieza P-1002 |
+| Dato | Pieza P-1001 | Pieza P-1002 |
 |---|---:|---:|
-| Cantidad de ensamblaje planificada | 20 | 20 |
-| Uso de BOM por ensamblaje | 4 | 2 |
-| Requisito bruto | 80 | 40 |
+| Cantidad planificada de ensambles | 20 | 20 |
+| Consumo BOM por ensamble | 4 | 2 |
+| Requerimiento bruto | 80 | 40 |
 | Stock neto disponible elegible | 70 | 50 |
 | Faltante inicial | 10 | 0 |
 
-El plan crea un requisito de 80 unidades de P-1001 y 40 unidades de P-1002. P-1001 tiene un faltante de 10 unidades, mientras que P-1002 tiene stock suficiente para el requisito planificado.
+Con un empaque estándar (`SNP`) de 10 unidades para `P-1001`, el faltante inmediato equivale a 1 paquete estándar (considerando adicionalmente el stock de seguridad y la demanda de otras estaciones). Si luego se reportan 18 ensambles buenos y 1 ensamble de scrap, el consumo teórico total asumiendo consumo completo en ambos casos será de $19 \times 4 = 76$ unidades de `P-1001` y $19 \times 2 = 38$ unidades de `P-1002`.
 
-Suponga que la cantidad de paquete estándar configurada para P-1001 es de 10 unidades. Si ninguna demanda adicional ni compromiso de inventario cambia el cálculo, el faltante bruto inmediato puede redondearse a un paquete estándar de 10 unidades.
+**Ciclo operativo diario en 5 pasos:**
+1. **Antes del turno:** Cargar el plan de producción, validar datos maestros y liberar tareas válidas.
+2. **Antes de iniciar producción:** Revisar demanda, detectar faltantes y comunicar reposición a Láser, Doblado y Mecanizado.
+3. **Antes del despacho:** Surtir desde el supermercado, verificar kit completo y capacidad del carrito, y confirmar salida/entrega.
+4. **Durante el turno:** Registrar unidades buenas, merma y paros; validar reportes antes de aplicar consumo.
+5. **Al cierre del turno:** Revisar cumplimiento, faltantes y entregas; ajustar diferencias físicas con movimientos documentados.
 
-Eso no demuestra automáticamente que el turno esté listo. El planificador también debe considerar la política de stock de seguridad, la demanda de cualquier otra estación, las recepciones confirmadas, las reservas y si el material físico puede entregarse antes de que comience la producción.
-
-La recomendación operativa es por lo tanto marcar P-1001 para reabastecimiento, verificar la fuente y el momento de entrega, y evaluar el kit completo de la estación antes del despacho. Una vez recibido el material aguas arriba y entregado el carrito, la producción puede proceder sujeta a los controles de liberación normales del taller.
-
-Si posteriormente se reportan 18 ensamblajes buenos y uno desechado, la política de consumo basada en BOM debe determinar si el consumo de material se calcula a partir de 19 ensamblajes totales o de otro registro de salida verificado. Bajo el supuesto de que tanto los ensamblajes buenos como los desechados consumen la cantidad estándar completa, el consumo de P-1001 sería \(19 \times 4 = 76\) unidades y el de P-1002 sería \(19 \times 2 = 38\) unidades.
-
-Estas son cifras ilustrativas para explicar la lógica de control, no resultados observados ni una salida de libro de trabajo probada.
-
-</details>
-
-<details>
-<summary><strong>Procedimiento Operativo — Ciclo de Control Diario de Cinco Pasos</strong></summary>
-
-1. **Antes del turno:** Ingrese el plan de producción, verifique sus referencias de datos maestros y libere las tareas válidas.
-2. **Antes de que comience la producción:** Revise la demanda, identifique los faltantes y comunique los requisitos de reabastecimiento a Láser, Plegado y Mecanizado.
-3. **Antes del despacho:** Recoja los materiales del supermercado, verifique la completitud del kit y la capacidad del carrito, y registre las confirmaciones de despacho y entrega.
-4. **Durante el turno:** Registre la producción buena, la merma y las excepciones operativas. Valide los informes antes de aplicar el consumo.
-5. **Al final del turno:** Revise el cumplimiento de producción, la exposición a faltantes y el rendimiento de entrega. Concilie las diferencias de inventario físico mediante ajustes documentados.
-
-</details>
-
-<details>
-<summary><strong>Mantenimiento de Datos y Solución de Problemas</strong></summary>
-
-**Agregar registros:** Agregue nuevas entradas dentro de las Tablas de Excel designadas para que las referencias estructuradas se expandan. Mantenga despejados los rangos de derrame de matriz dinámica.
-
-**Cambiar parámetros:** Modifique los valores de configuración aprobados en `01_SYS` en lugar de editar constantes de negocio en las fórmulas posteriores.
-
-**Proteger fórmulas:** Separe las celdas de entrada del operador de las celdas calculadas. Proteja las áreas de fórmulas cuando corresponda y documente quién puede modificar los datos maestros.
-
-**Resolver `#SPILL!`:** Identifique el rango de derrame obstruido y despeje el contenido de celdas no intencionado. No elimine una fórmula requerida para ocultar el error.
-
-**Investigar resultados sin cambios:** Verifique el modo de cálculo, el estado del plan, las claves de búsqueda y la validación de entradas. Confirme que el plan relevante haya sido liberado si la implementación filtra por planes liberados.
-
-**Investigar stock de seguridad sin cambios:** Confirme que el parámetro esté almacenado como número en lugar de texto, que la fórmula referencie la celda prevista y que el libro de trabajo haya recalculado.
-
-**Investigar códigos de informe inválidos:** Verifique los identificadores de estación y ensamblaje contra sus datos maestros. Use listas controladas cuando estén disponibles y elimine espacios no intencionados o diferencias de formato.
-
-</details>
-
-<details>
-<summary><strong>Compatibilidad, Escala y Colaboración</strong></summary>
-
-El diseño fuente apunta a Microsoft 365 o Excel 2021 y posteriores, sujeto a la disponibilidad de funciones en la versión instalada. Las versiones anteriores de Excel pueden no soportar las funciones de matriz dinámica y búsqueda requeridas.
-
-La especificación de implementación da estas referencias de escala de planificación:
-
-- Maestro de piezas individuales: aproximadamente 500 piezas, con un rango de diseño propuesto de 1–2,000.
-- Ensamblajes de soldadura: aproximadamente 50, con un rango de diseño propuesto de 1–500.
-- Historial de planes de producción e informes: una directriz recomendada a nivel de libro de trabajo de no más de 50,000 filas acumuladas antes de considerar el archivado.
-
-Estos son objetivos de diseño, no garantías de rendimiento evaluadas de forma independiente. La velocidad real de recálculo depende de las fórmulas, la estructura del libro de trabajo, el hardware y el volumen de datos.
-
-OneDrive o SharePoint pueden soportar visualización y edición compartida ligera. Para los registros operativos, se recomienda la responsabilidad centralizada de la entrada de planes de producción y de la entrada de recepciones de inventario para reducir actualizaciones en conflicto.
-
-</details>
-
-<details>
-<summary><strong>Alcance y Límites de Implementación</strong></summary>
-
-El libro de trabajo está destinado a proporcionar una capa ligera de control de flujo de materiales en planta. No implementa:
-
-- Diseño físico de la distribución de la fábrica y de rutas de ingeniería industrial.
-- Control a nivel de PLC de AGV o carritos automatizados.
-- Telemetría automática de equipos mediante IoT o SCADA.
-- Algoritmos completos de planificación y programación avanzada.
-- Una base de datos transaccional o un libro contable de inventario multiusuario de nivel empresarial, salvo implementación separada.
-- Confirmación automática de movimientos físicos sin un mecanismo definido de retroalimentación de operador o equipo.
-
-Estos límites deben considerarse al decidir si el marco es adecuado para un entorno de producción particular.
+**Compatibilidad y solución rápida:**
+- Compatible con **Microsoft 365** o **Excel 2021 y superior** (escala de diseño recomendada: ~500 piezas / ~50 ensambles de entrada, ampliable hasta 2,000 piezas / 500 ensambles).
+- **Error `#SPILL!`:** Alguna celda debajo bloquea la expansión de una matriz dinámica. Borra el contenido que obstruye; nunca elimines la fórmula principal.
+- **Cambio de parámetros:** Modifica los valores únicamente en `01_SYS`, nunca dentro de fórmulas individuales.
 
 </details>
 
 </details>
 
---
+---
 
-## Otras Herramientas de Esta Serie
+## Más Herramientas Económicas de Decisión para PyMEs de Theseus Workshop
 
-Explore herramientas adicionales ligeras de soporte a decisiones de manufactura y operaciones en el perfil de GitHub del propietario del proyecto:
+Si este libro en Acceso Anticipado te ahorró tiempo en planta, explora nuestra biblioteca completa de herramientas Excel simples y listas para usar en manufactura, costos, personal y operaciones — o [**visita la tienda completa de Theseus Workshop**](https://theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README):
 
-- **[project-time-tracking-excel-template](https://github.com/HyVoid/project-time-tracking-excel-template)** — ¿Qué proyectos se están desviando en costos de tiempo o margen? — Analice la asignación de costos de mano de obra de proyectos y la rentabilidad a través de carteras de proyectos activos.
-- **[Caf-audit-tool-for-efficient-reviews](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews)** — ¿Qué dimensión operativa está costando más ingresos y la fuga financiera exige una intervención inmediata? — Convierta observaciones estructuradas de cafeterías en una puntuación de diagnóstico ponderada, una estimación de fuga financiera y una lista priorizada de acciones correctivas.
-- **[Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit)** — ¿El menú tiene precios consistentes en todas las combinaciones de modificadores y tamaños o hay errores de precios ocultos esperando salir a la luz? — Centralice la configuración del menú del restaurante, las reglas de precios de modificadores y los datos de menú listos para POS en una única fuente de verdad gobernada.
-- **[wedding-planner](https://github.com/HyVoid/wedding-planner)** — ¿Qué tareas, costos y plazos de la planificación de la boda necesitan coordinación? — Coordine la gestión de proveedores, el seguimiento de tareas y el control presupuestario en los flujos de trabajo de planificación de bodas.
-- **[manufacturing-capacity-planning-template](https://github.com/HyVoid/manufacturing-capacity-planning-template)** — ¿Se está utilizando la capacidad de mano de obra de manera eficiente o la operación necesita diferente personal o programación? — Transforme los planes de producción y los datos de mano de obra en utilización de capacidad, asignación de costos laborales y decisiones de dotación de personal.
-- **[cin7-excel-reporting-template](https://github.com/HyVoid/cin7-excel-reporting-template)** — ¿Qué dicen los datos operativos de Cin7 sobre el rendimiento del negocio? — Traduzca los datos de inventario y operaciones de Cin7 en información accionable sobre el rendimiento del negocio.
-- **[employee-performance-dashboard-excel](https://github.com/HyVoid/employee-performance-dashboard-excel)** — ¿Qué empleados y proyectos están en riesgo de incumplir la entrega y dónde debe intervenir la gerencia antes de que venzan los plazos? — Conecte la planificación anual de trabajo, el seguimiento de ejecución, la evaluación ponderada del rendimiento y los informes de gerencia en un flujo de trabajo operativo continuo.
-- **[rental-property-management-excel-template](https://github.com/HyVoid/rental-property-management-excel-template)** — ¿Qué unidades están perdiendo ingresos por vacancia no detectada y qué rotaciones de inquilinos necesitan acción inmediata? — Transforme los registros de reservas en estado de ocupación en vivo, inteligencia de vacancia y alertas operativas en toda una cartera de alquileres.
-- **[workforce-planning-payroll-excel-dashboard](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard)** — ¿La organización está consumiendo su capacidad anual de personal más rápido de lo planificado y qué departamentos necesitan intervención antes de que los costos de horas extra se disparen? — Consolidate el gasto en nómina, las horas contratadas anuales, los ratios de horas extra y la utilización de la fuerza laboral en un marco de planificación de capacidad entre departamentos.
-- **[warehouse-billing-excel-template](https://github.com/HyVoid/warehouse-billing-excel-template)** — ¿Los cargos de facturación de almacén son precisos y trazables a los registros operativos subyacentes? — Calcule los cargos de almacenamiento, manipulación y transporte de almacén en estados de cuenta de clientes auditables.
-- **[commercial-hvac-plumbing-bid-estimator](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator)** — ¿Cuál es un precio de oferta defendible y auditable para este proyecto MEP comercial? — Estime y realice el seguimiento de los costos de proyectos MEP comerciales desde el cómputo métrico hasta la presentación final de la oferta.
-- **[landed-cost-calculator-excel](https://github.com/HyVoid/landed-cost-calculator-excel)** — ¿Por qué el costo landed a nivel de SKU de mi ERP difiere del de la API del agente de carga, y qué método de asignación está causando la erosión del margen? — Concilie y compare los cálculos de costo landed contra una plantilla de profesional para rastrear las diferencias de asignación de costos a nivel de SKU hasta su lógica contable subyacente.
-- **[hoa-budget-accounting-spreadsheet](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet)** — ¿Se están asignando correctamente los fondos de nuestra asociación de propietarios (HOA) y vamos bien con el presupuesto? — Categorice transacciones y genere informes de variaciones presupuestarias para la gestión financiera de HOA.
-- **[homeowner-management-excel-template](https://github.com/HyVoid/homeowner-management-excel-template)** — ¿Cuál es mi costo total real de ser propietario de una vivienda, incluyendo todos los gastos ocultos? — Calcule el costo total de propiedad de la vivienda integrando hipoteca, servicios públicos, mantenimiento y mejoras de capital.
-- **[crew-scheduling-excel-template](https://github.com/HyVoid/crew-scheduling-excel-template)** — ¿Podrá mi cuadrilla actual manejar la carga de trabajo cuando las fechas del proyecto se desplacen y se superpongan? — Pronostique la demanda de cuadrillas y las brechas de personal en un horizonte de 12 meses para respaldar decisiones de planificación de capacidad.
-- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — ¿Cómo evolucionarán con el tiempo el flujo de caja y el avance planificado de mi proyecto de construcción según el cronograma? — Convierta cronogramas de construcción y registros de partidas de oferta en curvas S automatizadas, pronósticos de costos por fases y rastreadores de avance planificado.
+### Manufactura, Inventario y Cadena de Suministro
+
+* [**manufacturing-capacity-planning-template**](https://github.com/HyVoid/manufacturing-capacity-planning-template) — *¿Se está utilizando eficientemente la capacidad laboral o necesitas ajustar personal y turnos?* Transforma planes de producción y datos laborales en utilización de capacidad, asignación de costos y decisiones de dotación.
+* [**landed-cost-calculator-excel**](https://github.com/HyVoid/landed-cost-calculator-excel) — *¿Por qué difiere el costo puesto en almacén por SKU frente a las facturas de flete y dónde se pierde margen?* Concilia y audita asignaciones de fletes, aranceles y costos de importación.
+* [**warehouse-billing-excel-template**](https://github.com/HyVoid/warehouse-billing-excel-template) — *¿Son exactos y auditables los cobros de almacenaje?* Convierte registros de almacenamiento, manejo y transporte en estados de facturación claros para clientes.
+* [**cin7-excel-reporting-template**](https://github.com/HyVoid/cin7-excel-reporting-template) — *¿Qué te dicen realmente tus datos operativos de Cin7 sobre el negocio?* Traduce exportaciones de inventario y operación de Cin7 en indicadores accionables.
+
+### Costos, Licitaciones y Flujo de Caja de Proyectos
+
+* [**commercial-hvac-plumbing-bid-estimator**](https://github.com/HyVoid/commercial-hvac-plumbing-bid-estimator) — *¿Cuál es un precio de oferta defendible y auditable para un proyecto comercial MEP?* Estima y controla costos comerciales desde el cómputo métrico hasta la propuesta final.
+* [**Schedule-Driven-Construction-Cash-Curve-Workbook**](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook) — *¿Cómo evolucionará el flujo de caja y el avance planificado de tu obra?* Convierte cronogramas y presupuestos de construcción en curvas S automatizadas y pronósticos de costos.
+* [**project-time-tracking-excel-template**](https://github.com/HyVoid/project-time-tracking-excel-template) — *¿Qué proyectos activos se están desviando en tiempo, costo o margen?* Analiza asignación de horas laborales y rentabilidad en todo el portafolio.
+
+### Personal, Turnos y Desempeño de Equipos
+
+* [**workforce-planning-payroll-excel-dashboard**](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard) — *¿Qué departamentos están consumiendo su capacidad anual demasiado rápido antes de que se disparen las horas extra?* Consolida nómina, horas contratadas, ratios de horas extra y utilización.
+* [**crew-scheduling-excel-template**](https://github.com/HyVoid/crew-scheduling-excel-template) — *¿Podrá tu cuadrilla actual absorber los cambios y solapamientos de proyectos?* Proyecta demanda de cuadrillas y brechas de personal a 12 meses.
+* [**employee-performance-dashboard-excel**](https://github.com/HyVoid/employee-performance-dashboard-excel) — *¿Qué proyectos o colaboradores requieren intervención temprana antes de incumplir plazos?* Conecta planificación anual, seguimiento de ejecución y evaluaciones ponderadas.
+
+### Hostelería, Propiedades y Operaciones Especializadas
+
+* [**Caf-audit-tool-for-efficient-reviews**](https://github.com/HyVoid/Caf-audit-tool-for-efficient-reviews) — *¿Qué brecha operativa está haciendo perder más ingresos en tu cafetería?* Convierte auditorías estructuradas en puntajes ponderados, estimación de fugas financieras y plan de acción.
+* [**Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit**](https://github.com/HyVoid/Restaurant-Menu-Configuration-Modifier-Pricing-Toolkit) — *¿Existen errores ocultos en precios de modificadores y tamaños que afectan tu margen?* Centraliza configuración de menús, reglas de precios y datos listos para POS.
+* [**rental-property-management-excel-template**](https://github.com/HyVoid/rental-property-management-excel-template) — *¿Qué unidades en alquiler pierden ingresos por vacancia no detectada?* Convierte reservas en ocupación en vivo, alertas de vacancia y tareas de rotación.
+* [**hoa-budget-accounting-spreadsheet**](https://github.com/HyVoid/hoa-budget-accounting-spreadsheet) — *¿Se asignan correctamente los fondos de la asociación de propietarios?* Categoriza transacciones y genera reportes claros de variación presupuestaria.
+* [**homeowner-management-excel-template**](https://github.com/HyVoid/homeowner-management-excel-template) — *¿Cuál es el costo real total de ser propietario de tu vivienda?* Integra hipoteca, servicios, mantenimiento y mejoras de capital en un solo lugar.
+* [**wedding-planner**](https://github.com/HyVoid/wedding-planner) — *¿Qué tareas, proveedores y presupuestos de boda requieren coordinación?* Organiza cronogramas, checklists y control de presupuesto de principio a fin.
+
+---
+
+## Comentarios de Acceso Anticipado, Preguntas y Actualizaciones
+
+Dado que este libro se encuentra en su **fase inicial de desarrollo** y se actualiza activamente hacia nuestra **versión completa para PyMEs de `$59`**, tu experiencia real en planta es fundamental. Ya sea que encuentres un caso borde en una fórmula, necesites adaptar una regla o quieras pedir una función que ahorre tiempo a tu equipo, nos encantará escucharte:
+
+* **Preguntas y ayuda de uso:** [Abrir una discusión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+* **Comentarios de Acceso Anticipado e ideas:** [Compartir una idea para futuras actualizaciones](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+* **Actualizaciones y hoja de ruta:** [Seguir actualizaciones del producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+* **Errores técnicos:** Usa el formulario **Report a bug** en la pestaña *Issues* de este repositorio indicando versión, área afectada, resultado esperado vs. real y pasos reproducibles.
+
+No envíes órdenes de producción reales, números de parte de clientes, condiciones de proveedores, planos de planta ni listas de materiales confidenciales. Utiliza códigos ficticios y un ejemplo sintético pequeño.
+
+## Aviso de Privacidad y Manejo de Datos
+
+Utiliza únicamente ejemplos sintéticos o debidamente anonimizados al reportar un problema. No publiques libros de trabajo reales ni registros de clientes, proveedores, empleados, producción, nómina o transacciones, ni credenciales o capturas de pantalla con información sensible en issues o discusiones públicas de GitHub.
+
+Para herramientas en navegador, no asumas comportamientos de almacenamiento o transmisión únicamente por la interfaz visual. Revisa la implementación vigente y, ante cualquier duda, realiza tus pruebas únicamente con datos sintéticos.
 
 ## Licencia
 
-Este proyecto especifica la **Licencia Apache 2.0**. Consulte el archivo `LICENSE` del repositorio para los términos de aplicación.
-
-
-
+Este proyecto se distribuye bajo la **Licencia Apache 2.0**. Consulta el archivo `LICENSE` del repositorio para conocer los términos aplicables.
