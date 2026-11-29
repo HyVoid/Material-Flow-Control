@@ -1337,7 +1337,7 @@ Because this workbook is in its **early development phase** and actively updated
 * **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 * **Early-tester feedback & feature ideas:** [Share an idea to shape future updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 * **Product updates & roadmap milestones:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-* **Technical bugs:** Use the **Report a bug** issue form in this repository. Please include the workbook/tool version, relevant workflow area, expected vs. actual result, and reproducible steps.
+* **Technical bugs:** Use the [**Report a bug**](https://github.com/HyVoid/shop-floor-mrp-kanban-excel-system/issues/new?template=bug-report.yml) issue form in this repository. Please include the workbook/tool version, relevant workflow area, expected vs. actual result, and reproducible steps.
 
 Do not submit real production orders, customer part numbers, supplier terms, factory layouts, or confidential manufacturing BOMs. Use made-up part IDs and a small synthetic BOM.
 
