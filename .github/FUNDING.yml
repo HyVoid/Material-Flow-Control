@@ -1,0 +1,5 @@
+# GitHub Sponsor button configuration for Theseus Workshop
+# Displays custom links directly in the top "Sponsor" modal & right sidebar
+custom:
+- https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=repo_sponsor
+- https://theseusworkshop.com?utm_source=github&utm_medium=repo_sponsor_store

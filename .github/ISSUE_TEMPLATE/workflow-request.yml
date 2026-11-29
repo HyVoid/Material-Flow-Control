@@ -1,0 +1,71 @@
+name: 💡 Early Access Feedback or New SMB Excel Toolkit Idea
+description: Help shape the upcoming $59 full release of this workbook—or suggest another simple business decision spreadsheet you need.
+title: "[Early Access Idea]: "
+labels: ["enhancement", "early-access-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing our **Early Access** workbook and helping shape **Theseus Workshop** toolkits!  
+        We are actively updating this spreadsheet toward a simple, cost-friendly full release for SMB workshops—your real-world feedback directly guides what we build next.  
+        *(Reminder: Please do not share confidential customer names, real BOMs, or sensitive pricing data.)*
+
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your Role / Team Context
+      description: Helps us keep the workbook simple and practical for real shop floors without software bloat.
+      options:
+        - Small Factory / Job-Shop Owner
+        - Production Planner / Scheduler
+        - Welding Foreman / Shift Supervisor
+        - Warehouse / Inventory / Purchasing Manager
+        - Operations Analyst / Industrial Engineer
+        - Other Business Manager / Practitioner
+    validations:
+      required: true
+
+  - type: dropdown
+    id: decision_area
+    attributes:
+      label: Which Decision Area Are You Trying to Simplify?
+      options:
+        - Material Planning / BOM / Kanban (Improve This Early Access Workbook)
+        - Job Costing / Quoting / Bid Estimating
+        - Production Capacity / Labor & Crew Scheduling
+        - Cash Flow / Margin / Profit Leak Analysis
+        - Inventory Valuation / Landed Cost / Warehouse Billing
+        - Other Operational Workflow
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: What Decision or Headache Takes Too Long Right Now?
+      description: Describe the real-world problem in plain English (e.g., "I spend 2 hours every Monday checking if we have enough sheet metal for rush jobs").
+      placeholder: Currently I have to manually check... and the biggest risk is...
+    validations:
+      required: true
+
+  - type: textarea
+    id: ideal_output
+    attributes:
+      label: What Simple 1-Minute Answer Would Make This Workbook Even Better?
+      description: If you could paste your numbers and get one clear answer or alert immediately, what would it show?
+      placeholder: I want to paste my orders and immediately see...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: excel_version
+    attributes:
+      label: Which Spreadsheet Environment Does Your Team Use?
+      options:
+        - Microsoft 365 (Desktop)
+        - Excel 2021 / 2024 (Desktop)
+        - Older Excel (2016 / 2019)
+        - Google Sheets
+        - Not Sure
+    validations:
+      required: false

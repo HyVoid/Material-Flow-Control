@@ -1,11 +1,14 @@
 blank_issues_enabled: false
 contact_links:
-- name: Questions & Usage Help
-  url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions
-  about: Ask usage questions and get workflow guidance in the central Discussions forum.
-- name: Ideas & Workflow Suggestions
-  url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas
-  about: Suggest a feature, workflow improvement, or new use case.
-- name: Product Updates
-  url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates
-  about: Follow product changes and release notes across the toolkit collection.
+  - name: 🎁 Get Early Access to the Excel Workbook (.xlsx) — Free / PWYW ($0+, Planned $59 Full)
+    url: https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=repo_issues
+    about: Download the offline SMB Excel template (zero VBA, Excel 2021+ / M365) while in Early Access.
+  - name: 🖥️ Try the Free Browser-Based Sandbox First
+    url: https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/
+    about: Test the BOM explosion and Kanban workflow instantly online with sample data.
+  - name: 💬 Early-Tester Feedback & Setup Help (Community Discussions)
+    url: https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas
+    about: Tell us what to improve for the planned $59 full release or ask how to adapt this template.
+  - name: 🧰 Browse More Cost-Friendly SMB Excel Decision Toolkits
+    url: https://theseusworkshop.com?utm_source=github&utm_medium=repo_issues_store
+    about: Explore simple, zero-bloat Excel toolkits for costing, capacity planning, bidding, and cash flow.
