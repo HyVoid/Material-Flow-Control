@@ -4,7 +4,7 @@ import { ActiveTab } from '../types';
 
 interface TopHeaderProps {
   activeTab: ActiveTab;
-  onOpenMobileSidebar: () => void;
+  onOpenSidebar: () => void;
   shortageCount: number;
   lastSavedText: string;
 }
@@ -64,7 +64,7 @@ const TAB_TITLES: Record<ActiveTab, { title: string; category: string; code: str
 
 export const TopHeader: React.FC<TopHeaderProps> = ({
   activeTab,
-  onOpenMobileSidebar,
+  onOpenSidebar,
   shortageCount,
   lastSavedText
 }) => {
@@ -75,28 +75,29 @@ export const TopHeader: React.FC<TopHeaderProps> = ({
   };
 
   return (
-    <header className="h-[52px] bg-white border-b border-[var(--color-border)] sticky top-0 z-20 px-6 lg:px-10 flex items-center justify-between select-none shadow-[var(--shadow-nav)]">
-      <div className="flex items-center gap-3">
-        {/* Mobile menu trigger */}
+    <header className="h-[52px] bg-[var(--color-surface)] border-b border-[var(--color-border)] sticky top-0 z-20 px-6 lg:px-10 flex items-center justify-between select-none shadow-[var(--shadow-nav)]">
+      <div className="flex items-center gap-3 min-w-0">
+        {/* Universal sidebar menu trigger */}
         <button
-          onClick={onOpenMobileSidebar}
-          className="lg:hidden p-1.5 -ml-1.5 text-[var(--color-primary)] hover:bg-gray-100 rounded-[var(--radius-sm)] transition-colors"
+          onClick={onOpenSidebar}
+          className="p-1.5 -ml-1.5 text-[var(--color-primary)] hover:bg-[var(--color-bg)] border border-transparent hover:border-[var(--color-border)] rounded-[var(--radius-sm)] transition-colors flex-shrink-0"
           title="Open Navigation Menu"
+          aria-label="Open Navigation Menu"
         >
           <Menu className="w-5 h-5" />
         </button>
 
         {/* Breadcrumb info */}
-        <div className="flex items-center gap-2 text-xs">
-          <span className="font-heading font-bold text-[13px] text-[var(--color-primary)] hidden sm:inline">
+        <div className="flex items-center gap-2 text-xs min-w-0">
+          <span className="font-heading font-bold text-[14px] text-[var(--color-primary)] hidden sm:inline flex-shrink-0">
             Theseus Workshop
           </span>
           <span className="text-[var(--color-border)] hidden sm:inline">/</span>
-          <span className="text-[var(--color-muted)] font-medium hidden md:inline">
+          <span className="text-[var(--color-muted)] font-medium hidden md:inline flex-shrink-0">
             {current.category}
           </span>
           <span className="text-[var(--color-border)] hidden md:inline">/</span>
-          <span className="font-mono text-[11px] font-bold text-[var(--color-accent)] bg-[var(--insight-bg)] px-2 py-0.5 rounded-[var(--radius-sm)] border border-[var(--color-border)]">
+          <span className="font-mono text-[11px] font-bold text-[var(--color-accent)] bg-[var(--insight-bg)] px-2 py-0.5 rounded-[var(--radius-sm)] border border-[var(--color-border)] flex-shrink-0">
             {current.code}
           </span>
           <span className="font-heading text-[14px] font-bold text-[var(--color-primary)] truncate max-w-[200px] sm:max-w-md">

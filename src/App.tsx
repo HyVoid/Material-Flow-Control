@@ -16,6 +16,7 @@ import { computeAll } from './utils/engine';
 import { Sidebar } from './components/Sidebar';
 import { TopHeader } from './components/TopHeader';
 import { Footer } from './components/Footer';
+import { BottomBanner } from './components/BottomBanner';
 import { CsvImportModal } from './components/CsvImportModal';
 import { ResetConfirmModal } from './components/ResetConfirmModal';
 
@@ -35,7 +36,7 @@ export default function App() {
   const [state, setState] = useState<AppState>(() => loadSavedState());
   const [activeTab, setActiveTab] = useState<ActiveTab>('10_DSH_Board');
   const [lastSavedFormatted, setLastSavedFormatted] = useState<string>('');
-  const [isOpenMobile, setIsOpenMobile] = useState<boolean>(false);
+  const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(false);
 
   const [isCsvModalOpen, setIsCsvModalOpen] = useState(false);
   const [isResetModalOpen, setIsResetModalOpen] = useState(false);
@@ -282,7 +283,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex bg-[var(--color-bg)] text-[var(--color-body-text)]">
-      {/* Left Sidebar Navigation */}
+      {/* Collapsible Left Sidebar Navigation */}
       <Sidebar
         activeTab={activeTab}
         onTabChange={setActiveTab}
@@ -292,16 +293,16 @@ export default function App() {
         onOpenResetModal={() => setIsResetModalOpen(true)}
         lastSavedText={lastSavedFormatted}
         shortageCount={shortageCount}
-        isOpenMobile={isOpenMobile}
-        onCloseMobile={() => setIsOpenMobile(false)}
+        isOpen={isSidebarOpen}
+        onClose={() => setIsSidebarOpen(false)}
       />
 
       {/* Main Content Body */}
-      <div className="flex-1 flex flex-col min-w-0 overflow-x-hidden">
+      <div className="flex-1 flex flex-col min-w-0 overflow-x-clip">
         {/* Top Header Bar */}
         <TopHeader
           activeTab={activeTab}
-          onOpenMobileSidebar={() => setIsOpenMobile(true)}
+          onOpenSidebar={() => setIsSidebarOpen(true)}
           shortageCount={shortageCount}
           lastSavedText={lastSavedFormatted}
         />
@@ -385,6 +386,9 @@ export default function App() {
 
         {/* Footer with Privacy Notice */}
         <Footer />
+
+        {/* Persistent Bottom Banner */}
+        <BottomBanner />
       </div>
 
       {/* Bulk CSV Import Modal */}
