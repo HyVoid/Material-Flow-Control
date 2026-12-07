@@ -12,7 +12,7 @@
 
 Designed for shop owners, production planners, material controllers, and welding supervisors managing high-mix batch fabrication (around 50 assemblies and 500 individual parts), the workbook keeps all calculation logic transparent and 100% offline with zero VBA macros.
 
-> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/) — Explore a representative shift-planning and BOM shortage workflow in your browser using pre-loaded welding shop sample data. This browser trial demonstrates the problem-solving process; it does not include the full multi-sheet analysis, master-data management, or offline reporting capabilities of the Excel workbook.
+> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/Material-Flow-Control/) — Explore a representative shift-planning and BOM shortage workflow in your browser using pre-loaded welding shop sample data. This browser trial demonstrates the problem-solving process; it does not include the full multi-sheet analysis, master-data management, or offline reporting capabilities of the Excel workbook.
 >
 > **Use the Excel workbook:** [Get Early Access on Theseus Workshop (`$0+` PWYW, `.xlsx`)](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README) — Download the complete offline Excel workbook immediately, or review the edition and access options below (including the 24-hour Google Sheets link request via GitHub Discussions).
 
@@ -75,7 +75,7 @@ Enter the production date, shift, target welding station, assembly ID, and plann
 ### Step 4: Log Actual Shift Output & Scrap to Refresh Tomorrow's Balances (`09_ACT_Report` → `10_DSH_Board`)
 At shift end, record actual good assemblies and scrapped units per completed job. The workbook calculates plan variance, flags scrap rates exceeding tolerance, backflushes component consumption to update live balances, and refreshes the operations dashboard for the next shift.
 
-> **Browser Demo vs. Excel Workbook Scope:** In the [**interactive browser demo**](https://hyvoid.github.io/shop-floor-mrp-kanban-excel-system/), you can step through a pre-loaded version of Step 3 (testing how shift quantities translate into BOM demand, shortages, and kitting status). Maintaining your own part master, multi-assembly BOM tables, physical inventory adjustments, shift history, and full closed-loop backflushing requires the offline Excel workbook.
+> **Browser Demo vs. Excel Workbook Scope:** In the [**interactive browser demo**](https://hyvoid.github.io/Material-Flow-Control/), you can step through a pre-loaded version of Step 3 (testing how shift quantities translate into BOM demand, shortages, and kitting status). Maintaining your own part master, multi-assembly BOM tables, physical inventory adjustments, shift history, and full closed-loop backflushing requires the offline Excel workbook.
 
 ---
 
