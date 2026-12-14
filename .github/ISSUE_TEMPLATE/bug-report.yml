@@ -46,6 +46,18 @@ body:
     validations:
       required: true
 
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the smallest repeatable sequence using synthetic or made-up part IDs.
+      placeholder: |
+        1. Open the relevant worksheet or browser sandbox.
+        2. Enter synthetic sample values.
+        3. Run the calculation.
+        4. Observe the unexpected result.
+    validations:
+      required: true
   - type: checkboxes
     id: privacy_check
     attributes:
