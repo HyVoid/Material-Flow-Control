@@ -1296,7 +1296,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions, workflow fit & free 24-hour copy requests:** [Ask a question or post your email + repo name (`Material-Flow-Control`)](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Material-Flow-Control/issues) *(include the workbook/demo version, workflow area, expected vs. actual result, and reproducible steps)*
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Material-Flow-Control/issues/new?template=bug-report.yml) *(include the workbook/demo version, workflow area, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: Use synthetic or adequately de-identified examples only (such as made-up part IDs and small synthetic BOMs). Other than voluntarily sharing a contact email in Discussions when requesting a 24-hour copy link, do not upload real production orders, customer part numbers, supplier terms, factory layouts, confidential manufacturing BOMs, raw workbooks, credentials, or screenshots containing sensitive business data. For browser-based tools, do not infer data storage or transmission behavior from the interface alone—review the implementation and use synthetic data when uncertain._
