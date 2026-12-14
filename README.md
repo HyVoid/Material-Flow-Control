@@ -39,7 +39,7 @@ All workbook editions address the same shop-floor material flow problem and shar
 
 - **Early Access Commercial Offer (Current):** Available now at **`$0+` (Pay What You Want)** via the [**Theseus Workshop Product Page**](https://theseusworkshop.com/l/qnojv?utm_source=github&utm_medium=GitHub%20README). Enter `0` to download free or contribute what feels fair to support ongoing updates and receive automatic update notifications.
 - **Future Two-Edition Structure (Same Storefront Page):** When the full release ships, the **Forever-Free Core Edition** will remain permanently free on the same product page to solve the complete core shop-floor planning decision, alongside the optional **Pro Edition (planned `$59` one-time purchase, no subscription)**.
-- **Alternative Delivery Route (24-Hour Google Sheets Copy Link):** If checking out on the storefront is not convenient, post your **email address** and **this repository name (`shop-floor-mrp-kanban-excel-system`)** in [**GitHub Discussions**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to receive a free downloadable Google Sheets link within 24 hours.
+- **Alternative Delivery Route (24-Hour Google Sheets Copy Link):** If checking out on the storefront is not convenient, post your **email address** and **this repository name (`Material-Flow-Control`)** in [**GitHub Discussions**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) to receive a free downloadable Google Sheets link within 24 hours.
 - **Compatibility Note:** The workbook calculation engine relies on native **Microsoft Excel 2021+ / Microsoft 365 dynamic array functions** (`XLOOKUP`, `LET`, `FILTER`, `HSTACK`, `CHOOSEROWS`) to remain macro-free. If you use the Google Sheets delivery route, **download the file as `.xlsx` and open it in desktop Microsoft Excel**; opening it online in Google Sheets may display `#NAME?` formula warnings.
 
 ---
@@ -1294,7 +1294,7 @@ These boundaries should be considered when deciding whether the framework is sui
 
 This product is maintained and improved through practical use and user feedback. Whether you have a question about workflow fit, want to request a 24-hour Google Sheets copy link, have an idea for future Free Core or Pro updates, or encounter a technical issue, you can participate through the links below:
 
-- **Questions, workflow fit & free 24-hour copy requests:** [Ask a question or post your email + repo name (`shop-floor-mrp-kanban-excel-system`)](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Questions, workflow fit & free 24-hour copy requests:** [Ask a question or post your email + repo name (`Material-Flow-Control`)](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Material-Flow-Control/issues) *(include the workbook/demo version, workflow area, expected vs. actual result, and reproducible steps)*
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
