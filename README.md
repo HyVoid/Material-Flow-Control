@@ -1318,9 +1318,9 @@ Explore related tools that support adjacent manufacturing, supply-chain, invento
 
 - [**manufacturing-capacity-planning-template**](https://github.com/HyVoid/manufacturing-capacity-planning-template) — Translate production plans and labor data into capacity utilization, labor cost allocation, and staffing decisions.
 - [**landed-cost-calculator-excel**](https://github.com/HyVoid/landed-cost-calculator-excel) — Reconcile and benchmark SKU-level landed cost allocations across freight, duties, and accounting logic.
-- [**warehouse-billing-excel-template**](https://github.com/HyVoid/warehouse-billing-excel-template) — Convert storage, handling, and transport records into transparent, auditable warehouse billing statements.
+- [**Warehouse-Billing-tracker**](https://github.com/HyVoid/Warehouse-Billing-tracker) — Convert storage, handling, and transport records into transparent, auditable warehouse billing statements.
 - [**cin7-excel-reporting-template**](https://github.com/HyVoid/cin7-excel-reporting-template) — Translate Cin7 inventory and operations exports into clear operational performance insights.
-- [**workforce-planning-payroll-excel-dashboard**](https://github.com/HyVoid/workforce-planning-payroll-excel-dashboard) — Consolidate payroll spending, contracted labor hours, overtime ratios, and department utilization in one capacity model.
+- [**workforce-payroll-planning-**](https://github.com/HyVoid/workforce-payroll-planning-) — Consolidate payroll spending, contracted labor hours, overtime ratios, and department utilization in one capacity model.
 - [**crew-scheduling-excel-template**](https://github.com/HyVoid/crew-scheduling-excel-template) — Forecast crew demand and staffing gaps across overlapping shift and project schedules.
 
 ---
